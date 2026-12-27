@@ -18,8 +18,8 @@
 </div>
 
 <div align="center">
-    <img src="https://img.shields.io/badge/Accessibility-Inclusion-009688" alt="Accessibility and inclusion" />
-    <img src="https://img.shields.io/badge/Neurodivergent-pride-blueviolet" alt="Neurodivergent pride" />
+    <img src="assets/selos/accessibility.svg" alt="Accessibility and inclusion" />
+    <img src="assets/selos/neurodivergent.svg" alt="Neurodivergent pride" />
 </div>
 
 <br>
@@ -35,9 +35,9 @@
 | 🗓️&nbsp;**Available** | **Remote**, or hybrid if it is in **Tucuruí**. For remote work based on deliverables, I do my best **in the evenings**. In the mornings I work best **from 10 a.m.**, and I start earlier when needed. In the afternoons I have in-person classes at UFPA |
 | 📍&nbsp;**Where** | Tucuruí, Pará, Brazil (UTC-3) · person with a disability (PwD) · native Portuguese, intermediate English |
 
-<a href="https://www.linkedin.com/in/robertaferreira91/"><img src="https://img.shields.io/badge/LinkedIn-robertaferreira91-6495ED?style=for-the-badge" alt="LinkedIn"></a>
-<a href="mailto:robertaferreira.ec@gmail.com"><img src="https://img.shields.io/badge/Email-write_to_me-8A2BE2?style=for-the-badge" alt="Email me"></a>
-<a href="#projects-with-purpose"><img src="https://img.shields.io/badge/Projects-see_now-009688?style=for-the-badge" alt="See projects"></a>
+<a href="https://www.linkedin.com/in/robertaferreira91/"><img src="assets/selos/linkedin.svg" alt="LinkedIn"></a>
+<a href="mailto:robertaferreira.ec@gmail.com"><img src="assets/selos/email-en.svg" alt="Email me"></a>
+<a href="#projects-with-purpose"><img src="assets/selos/projects.svg" alt="See projects"></a>
 
 </div>
 

@@ -18,8 +18,8 @@
 </div>
 
 <div align="center">
-    <img src="https://img.shields.io/badge/Acessibilidade-Inclusão-009688" alt="Acessibilidade e inclusão" />
-    <img src="https://img.shields.io/badge/Neurodivergent-pride-blueviolet" alt="Neurodivergent pride" />
+    <img src="assets/selos/acessibilidade.svg" alt="Acessibilidade e inclusão" />
+    <img src="assets/selos/neurodivergent.svg" alt="Neurodivergent pride" />
     <a href="https://github.com/prfs91">
         <img src="https://komarev.com/ghpvc/?username=prfs91&color=blue&style=flat" alt="Visitas ao perfil">
     </a>
@@ -38,9 +38,9 @@
 | 🗓️&nbsp;**Posso** | **Remoto**, ou híbrido se for em **Tucuruí**. No remoto por entregas, rendo mais **à noite**. De manhã, funciono melhor **a partir das 10h**, e começo mais cedo quando precisa. À tarde, tenho aula presencial na UFPA |
 | 📍&nbsp;**Onde** | Tucuruí, Pará · PcD · português nativo e inglês intermediário |
 
-<a href="https://www.linkedin.com/in/robertaferreira91/"><img src="https://img.shields.io/badge/LinkedIn-robertaferreira91-6495ED?style=for-the-badge" alt="LinkedIn de Roberta Ferreira"></a>
-<a href="mailto:robertaferreira.ec@gmail.com"><img src="https://img.shields.io/badge/E--mail-me_chama-8A2BE2?style=for-the-badge" alt="Enviar e-mail para Roberta"></a>
-<a href="#projetos-com-proposito"><img src="https://img.shields.io/badge/Projetos-ver_agora-009688?style=for-the-badge" alt="Ir para os projetos"></a>
+<a href="https://www.linkedin.com/in/robertaferreira91/"><img src="assets/selos/linkedin.svg" alt="LinkedIn de Roberta Ferreira"></a>
+<a href="mailto:robertaferreira.ec@gmail.com"><img src="assets/selos/email.svg" alt="Enviar e-mail para Roberta"></a>
+<a href="#projetos-com-proposito"><img src="assets/selos/projetos.svg" alt="Ir para os projetos"></a>
 
 </div>
 
