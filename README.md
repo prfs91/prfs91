@@ -357,6 +357,9 @@ Se minha mente é um grafo, estas são as pessoas que viraram conexão. Clica na
   <br>
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=prfs91&theme=github_dark" alt="Estatísticas do GitHub">
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=prfs91&theme=github_dark" alt="Linguagens mais usadas por repositório">
+  <br><br>
+  <img src="https://raw.githubusercontent.com/prfs91/prfs91/output/robo.svg" width="100%" alt="Um robô seguidor de linha percorre as minhas contribuições do último ano e carrega a bateria com cada uma">
+  <p><sub>🤖 Aqui não tem cobrinha: a pista é desenhada pelos meus commits, e o robô segue a linha.</sub></p>
 </div>
 
 ---
