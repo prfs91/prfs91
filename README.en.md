@@ -436,17 +436,12 @@ Pick the node of my mind you connect with, say hi and join the graph.
 
 <div align="center">
 
-This README grew from my own ideas and from good ideas in my network, adapted to my way of being. Thank you to each of these people. 💜
+These profiles inspired me as I created this README. Thank you! 💜
 
 <!--inspiracoes:inicio-->
-<a href="https://github.com/Nai64"><img src="assets/inspiracoes/Nai64-en.svg" width="32%" alt="@Nai64: custom drawings → my banner"></a>
-<a href="https://github.com/OfficialCodeVoyage"><img src="assets/inspiracoes/OfficialCodeVoyage-en.svg" width="32%" alt="@OfficialCodeVoyage: snake → my robot"></a>
-<a href="https://github.com/davinyleticia"><img src="assets/inspiracoes/davinyleticia-en.svg" width="32%" alt="@davinyleticia: snake and two languages"></a>
-<a href="https://github.com/Carol42"><img src="assets/inspiracoes/Carol42-en.svg" width="32%" alt="@Carol42: guestbook"></a>
-<a href="https://github.com/valmir1227"><img src="assets/inspiracoes/valmir1227-en.svg" width="32%" alt="@valmir1227: project screenshots → showcase"></a>
-<a href="https://github.com/idimetrix"><img src="assets/inspiracoes/idimetrix-en.svg" width="32%" alt="@idimetrix: real images → showcase"></a>
-<a href="https://github.com/IagoAntunes"><img src="assets/inspiracoes/IagoAntunes-en.svg" width="32%" alt="@IagoAntunes: English version"></a>
-<a href="https://github.com/r9drig-tech"><img src="assets/inspiracoes/r9drig-tech-en.svg" width="32%" alt="@r9drig-tech: postgraduate modules"></a>
+<a href="https://github.com/OfficialCodeVoyage"><img src="assets/inspiracoes/OfficialCodeVoyage.svg" width="32%" alt="Pavlo Bondarenko (@OfficialCodeVoyage)"></a>
+<a href="https://github.com/Carol42"><img src="assets/inspiracoes/Carol42.svg" width="32%" alt="Caroline Heloíse (@Carol42)"></a>
+<a href="https://github.com/r9drig-tech"><img src="assets/inspiracoes/r9drig-tech.svg" width="32%" alt="Rodrigo Salgado (@r9drig-tech)"></a>
 <!--inspiracoes:fim-->
 
 </div>

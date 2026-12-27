@@ -376,21 +376,24 @@ def recebe():
 
 
 def inspiracoes():
-    usados, cartoes = set(), {}
-    for idioma in READMES:
-        cartoes[idioma] = []
-        for n, p in enumerate(DADOS["inspiracoes"]):
-            cor = [AZUL, ROXO, VERDE][n % 3]
-            miolo = (f'<rect x="1.5" y="1.5" width="397" height="77" rx="38.5" fill="{FUNDO}" stroke="{cor}" stroke-width="2.5"/>'
-                     + bolinha(p["login"], 42, 40, 26, cor)
-                     + texto(84, 36, "@" + p["login"], 19, peso=700, ancora="start")
-                     + texto(84, 60, p[idioma], 16.5, "#b7bfc8", ancora="start"))
-            nome = f'{p["login"]}-{idioma}.svg'
-            salva(ASSETS / "inspiracoes" / nome, svg(0, 0, 400, 80, miolo, f'@{p["login"]}: {p[idioma]}'))
-            usados.add(nome)
-            cartoes[idioma].append(f'<a href="https://github.com/{p["login"]}"><img src="assets/inspiracoes/{nome}" width="32%" '
-                                   f'alt="@{p["login"]}: {escape(p[idioma])}"></a>')
-    bloco("inspiracoes", {i: "\n".join(c) for i, c in cartoes.items()})
+    """Foto, nome do perfil e @usuário de quem inspirou, com link para o perfil."""
+    usados, cartoes = set(), []
+    for n, p in enumerate(DADOS["inspiracoes"]):
+        login, nome, cor = p["login"], p["nome"], [AZUL, ROXO, VERDE][n % 3]
+        try:
+            nome = api(f"users/{login}").get("name") or nome
+        except OSError as erro:
+            print(f"::warning::Sem o nome atual de {login}: {erro}")
+        curto = nome if len(nome) <= 28 else nome[:27] + "…"
+        rotulo = f"{nome} (@{login})"
+        miolo = (f'<rect x="1.5" y="1.5" width="397" height="77" rx="38.5" fill="{FUNDO}" stroke="{cor}" stroke-width="2.5"/>'
+                 + bolinha(login, 42, 40, 26, cor)
+                 + texto(84, 36, curto, 19, peso=700, ancora="start")
+                 + texto(84, 60, "@" + login, 16.5, "#b7bfc8", ancora="start"))
+        salva(ASSETS / "inspiracoes" / f"{login}.svg", svg(0, 0, 400, 80, miolo, rotulo))
+        usados.add(f"{login}.svg")
+        cartoes.append(f'<a href="https://github.com/{login}"><img src="assets/inspiracoes/{login}.svg" width="32%" alt="{escape(rotulo)}"></a>')
+    bloco("inspiracoes", "\n".join(cartoes))
     for f in (ASSETS / "inspiracoes").glob("*.svg"):
         if f.name not in usados:
             f.unlink()

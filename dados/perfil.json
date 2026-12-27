@@ -22,13 +22,8 @@
     }
   },
   "inspiracoes": [
-    { "login": "Nai64", "pt": "desenhos próprios → meu banner", "en": "custom drawings → my banner" },
-    { "login": "OfficialCodeVoyage", "pt": "cobrinha → meu robô", "en": "snake → my robot" },
-    { "login": "davinyleticia", "pt": "cobrinha e dois idiomas", "en": "snake and two languages" },
-    { "login": "Carol42", "pt": "livro de visitas", "en": "guestbook" },
-    { "login": "valmir1227", "pt": "telas dos projetos → vitrine", "en": "project screenshots → showcase" },
-    { "login": "idimetrix", "pt": "imagens reais → vitrine", "en": "real images → showcase" },
-    { "login": "IagoAntunes", "pt": "versão em inglês", "en": "English version" },
-    { "login": "r9drig-tech", "pt": "módulos da pós", "en": "postgraduate modules" }
+    { "login": "OfficialCodeVoyage", "nome": "Pavlo Bondarenko" },
+    { "login": "Carol42", "nome": "Caroline Heloíse" },
+    { "login": "r9drig-tech", "nome": "Rodrigo Salgado" }
   ]
 }

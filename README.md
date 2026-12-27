@@ -438,17 +438,12 @@ Escolhe em qual nó da minha mente você se conecta, deixa um oi e entra para o 
 
 <div align="center">
 
-Este README nasceu das minhas ideias e de boas ideias da minha rede, adaptadas ao meu jeito. Obrigada a cada uma destas pessoas. 💜
+Estes perfis me inspiraram na criação deste README. Obrigada! 💜
 
 <!--inspiracoes:inicio-->
-<a href="https://github.com/Nai64"><img src="assets/inspiracoes/Nai64-pt.svg" width="32%" alt="@Nai64: desenhos próprios → meu banner"></a>
-<a href="https://github.com/OfficialCodeVoyage"><img src="assets/inspiracoes/OfficialCodeVoyage-pt.svg" width="32%" alt="@OfficialCodeVoyage: cobrinha → meu robô"></a>
-<a href="https://github.com/davinyleticia"><img src="assets/inspiracoes/davinyleticia-pt.svg" width="32%" alt="@davinyleticia: cobrinha e dois idiomas"></a>
-<a href="https://github.com/Carol42"><img src="assets/inspiracoes/Carol42-pt.svg" width="32%" alt="@Carol42: livro de visitas"></a>
-<a href="https://github.com/valmir1227"><img src="assets/inspiracoes/valmir1227-pt.svg" width="32%" alt="@valmir1227: telas dos projetos → vitrine"></a>
-<a href="https://github.com/idimetrix"><img src="assets/inspiracoes/idimetrix-pt.svg" width="32%" alt="@idimetrix: imagens reais → vitrine"></a>
-<a href="https://github.com/IagoAntunes"><img src="assets/inspiracoes/IagoAntunes-pt.svg" width="32%" alt="@IagoAntunes: versão em inglês"></a>
-<a href="https://github.com/r9drig-tech"><img src="assets/inspiracoes/r9drig-tech-pt.svg" width="32%" alt="@r9drig-tech: módulos da pós"></a>
+<a href="https://github.com/OfficialCodeVoyage"><img src="assets/inspiracoes/OfficialCodeVoyage.svg" width="32%" alt="Pavlo Bondarenko (@OfficialCodeVoyage)"></a>
+<a href="https://github.com/Carol42"><img src="assets/inspiracoes/Carol42.svg" width="32%" alt="Caroline Heloíse (@Carol42)"></a>
+<a href="https://github.com/r9drig-tech"><img src="assets/inspiracoes/r9drig-tech.svg" width="32%" alt="Rodrigo Salgado (@r9drig-tech)"></a>
 <!--inspiracoes:fim-->
 
 </div>
