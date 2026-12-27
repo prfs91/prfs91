@@ -32,6 +32,7 @@
 | 🎯&nbsp;**Busco** | Estágio em **Engenharia de Dados**, de preferência onde dados encontram hardware: IoT, sensores e automação |
 | 🤖&nbsp;**Agora** | Bolsista no **Espaço Droid (UFPA)**, laboratório de robótica de baixo custo, com Arduino e ESP32 |
 | 📊&nbsp;**Já&nbsp;fiz** | Pipeline com **850 mil registros** do IBGE, telemetria de hardware com **121 logs** e um detector de *deadlock* em equipe |
+| 🗓️&nbsp;**Posso** | **Remoto**, ou híbrido se for em **Tucuruí**. No remoto por entregas, rendo mais **à noite**. De manhã, funciono melhor **a partir das 10h**, e começo mais cedo quando precisa. À tarde, tenho aula presencial na UFPA |
 | 📍&nbsp;**Onde** | Tucuruí, Pará · PcD · português nativo e inglês intermediário |
 
 <a href="https://www.linkedin.com/in/robertaferreira91/"><img src="https://img.shields.io/badge/LinkedIn-robertaferreira91-6495ED?style=for-the-badge" alt="LinkedIn de Roberta Ferreira"></a>
