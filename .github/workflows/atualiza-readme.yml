@@ -94,7 +94,15 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
           NUMERO: ${{ github.event.issue.number }}
+          VISITA: ${{ github.event.issue.body }}
         run: |
-          gh issue close "$NUMERO" --comment "🌱 Visita aprovada! Se você autorizou, seu nó já está no [grafo](https://github.com/$GITHUB_REPOSITORY_OWNER). / Visit approved! If you agreed to appear, your node is now in the graph.
+          if [[ "$VISITA" == *"How did you find me?"* ]]; then
+            RECADO="🌱 Visit approved! If you agreed to appear, your node is now in the [graph](https://github.com/$GITHUB_REPOSITORY_OWNER/$GITHUB_REPOSITORY_OWNER/blob/main/README.en.md#guestbook).
 
-          <sub>🤖 Mensagem automática / Automatic message</sub>"
+          <sub>🤖 Automatic message</sub>"
+          else
+            RECADO="🌱 Visita aprovada! Se você autorizou, seu nó já está no [grafo](https://github.com/$GITHUB_REPOSITORY_OWNER#livro-de-visitas).
+
+          <sub>🤖 Mensagem automática</sub>"
+          fi
+          gh issue close "$NUMERO" --comment "$RECADO"

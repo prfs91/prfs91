@@ -1,0 +1,77 @@
+name: "🌱 Guestbook"
+description: "Say hi and become a node in my graph"
+title: "🌱 Visit"
+labels: ["visita"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        ### Hi, so glad you're here! 💙
+        I'd love to know who stopped by and what brought you here. It takes a minute.
+
+        ⚠️ **Everything you write here is public on GitHub.** For jobs or anything private, please [email me](mailto:robertaferreira.ec@gmail.com).
+
+  - type: dropdown
+    id: origem
+    attributes:
+      label: How did you find me?
+      options:
+        - "🔗 LinkedIn post or profile"
+        - "💻 A commit, issue or pull request"
+        - "📦 One of my projects"
+        - "🗣️ Someone recommended me"
+        - "🎓 University, robotics lab or event"
+        - "🔎 Search"
+        - "✨ Another way"
+    validations:
+      required: true
+
+  - type: input
+    id: detalhe
+    attributes:
+      label: Which one?
+      description: "The post, the commit, the project or who recommended me"
+      placeholder: "E.g. the deadlock detector"
+
+  - type: dropdown
+    id: motivo
+    attributes:
+      label: What brings you here?
+      multiple: true
+      options:
+        - "👋 Just saying hi"
+        - "📊 Talking about data and AI"
+        - "🤖 Robotics, Arduino and ESP32"
+        - "♿ Accessibility and inclusion"
+        - "🧠 Neurodivergence"
+        - "🌱 Learning together"
+        - "💼 Work or partnership"
+    validations:
+      required: true
+
+  - type: dropdown
+    id: tema
+    attributes:
+      label: Which node of my mind do you connect with?
+      options:
+        - "math"
+        - "data"
+        - "AI"
+        - "inclusion"
+        - "sensors"
+        - "robotics"
+    validations:
+      required: true
+
+  - type: textarea
+    id: recado
+    attributes:
+      label: Leave a message
+      placeholder: "Tell me what caught your eye, share an idea or just say hi 💙"
+
+  - type: checkboxes
+    id: mostrar
+    attributes:
+      label: May I show you in the graph?
+      options:
+        - label: "Yes, you can show my photo, my username and the node I chose"

@@ -376,12 +376,12 @@ I like knowing who stops by and what brought each person here: a post, a commit,
 Pick the node of my mind you connect with, say hi and join the graph.
 
 <!--visitas:inicio-->
-<div><a href="https://github.com/prfs91/prfs91/issues/new?template=livro-de-visitas.yml"><img src="assets/visitas/vaga-0-0.en.svg" align="top" width="16.666%" alt="Say hi"></a><a href="https://github.com/prfs91/prfs91/issues/new?template=livro-de-visitas.yml"><img src="assets/visitas/vaga-0-1.en.svg" align="top" width="16.666%" alt="Say hi"></a><a href="https://github.com/prfs91/prfs91/issues/new?template=livro-de-visitas.yml"><img src="assets/visitas/vaga-0-2.en.svg" align="top" width="16.666%" alt="Say hi"></a><a href="https://github.com/prfs91/prfs91/issues/new?template=livro-de-visitas.yml"><img src="assets/visitas/vaga-0-3.en.svg" align="top" width="16.666%" alt="Say hi"></a><a href="https://github.com/prfs91/prfs91/issues/new?template=livro-de-visitas.yml"><img src="assets/visitas/vaga-0-4.en.svg" align="top" width="16.666%" alt="Say hi"></a><a href="https://github.com/prfs91/prfs91/issues/new?template=livro-de-visitas.yml"><img src="assets/visitas/vaga-0-5.en.svg" align="top" width="16.666%" alt="Say hi"></a></div>
+<div><a href="https://github.com/prfs91/prfs91/issues/new?template=guestbook.yml"><img src="assets/visitas/vaga-0-0.en.svg" align="top" width="16.666%" alt="Say hi"></a><a href="https://github.com/prfs91/prfs91/issues/new?template=guestbook.yml"><img src="assets/visitas/vaga-0-1.en.svg" align="top" width="16.666%" alt="Say hi"></a><a href="https://github.com/prfs91/prfs91/issues/new?template=guestbook.yml"><img src="assets/visitas/vaga-0-2.en.svg" align="top" width="16.666%" alt="Say hi"></a><a href="https://github.com/prfs91/prfs91/issues/new?template=guestbook.yml"><img src="assets/visitas/vaga-0-3.en.svg" align="top" width="16.666%" alt="Say hi"></a><a href="https://github.com/prfs91/prfs91/issues/new?template=guestbook.yml"><img src="assets/visitas/vaga-0-4.en.svg" align="top" width="16.666%" alt="Say hi"></a><a href="https://github.com/prfs91/prfs91/issues/new?template=guestbook.yml"><img src="assets/visitas/vaga-0-5.en.svg" align="top" width="16.666%" alt="Say hi"></a></div>
 <!--visitas:fim-->
 
 <br>
 
-<a href="https://github.com/prfs91/prfs91/issues/new?template=livro-de-visitas.yml"><img src="assets/botoes/oi-en.svg" height="38" alt="Say hi"></a>
+<a href="https://github.com/prfs91/prfs91/issues/new?template=guestbook.yml"><img src="assets/botoes/oi-en.svg" height="38" alt="Say hi"></a>
 
 <sub>Your message will be public on GitHub. If it is about a job, please <a href="mailto:robertaferreira.ec@gmail.com">email me</a>.</sub>
 

@@ -258,21 +258,31 @@ ORIGENS_EN = {"commit ou PR": "commit or PR", "projeto": "project", "recomendaç
               "UFPA ou evento": "university or event", "pesquisa": "search", "outro": "other"}
 NOS = {"matemática": AZUL, "dados": "#7C8CF8", "IA": ROXO, "inclusão": VERDE, "sensores": "#38BDF8", "robótica": "#F472B6"}
 NOS_EN = {"matemática": "math", "dados": "data", "IA": "AI", "inclusão": "inclusion", "sensores": "sensors", "robótica": "robotics"}
-FORMULARIO = f"https://github.com/{REPO}/issues/new?template=livro-de-visitas.yml"
+NOS_PT = {en: pt for pt, en in NOS_EN.items()}
+NOVA = f"https://github.com/{REPO}/issues/new?template="
+FORMULARIOS = {"pt": NOVA + "livro-de-visitas.yml", "en": NOVA + "guestbook.yml"}
+# Perguntas dos dois formulários que o script precisa ler
+PERGUNTAS = {
+    "Como você me achou?": "origem", "How did you find me?": "origem",
+    "Em qual nó da minha mente você se conecta?": "tema", "Which node of my mind do you connect with?": "tema",
+    "Posso te mostrar no grafo?": "mostrar", "May I show you in the graph?": "mostrar",
+}
 VAGAS_POR_LINHA, MAXIMO = 6, 12
 
 
 def respostas(corpo):
-    """Lê o formulário da issue: {pergunta em português: resposta}."""
+    """Lê o formulário da issue, em português ou inglês: {campo: resposta}."""
     partes = re.split(r"^### +(.+?)\s*$", corpo or "", flags=re.M)[1:]
     r = {}
     for pergunta, resposta in zip(partes[::2], partes[1::2]):
-        r.setdefault(pergunta.split(" / ")[0].strip(), resposta.strip())
+        campo = PERGUNTAS.get(pergunta.split(" / ")[0].strip())
+        if campo:
+            r.setdefault(campo, resposta.strip())
     return r
 
 
 def origem(r):
-    escolha = r.get("Como você me achou?", "")
+    escolha = r.get("origem", "")
     return next((nome for emoji, nome in ORIGENS.items() if escolha.startswith(emoji)), "outro")
 
 
@@ -286,11 +296,12 @@ def visitas():
     lista, vieram = {}, Counter()
     for i in issues:
         r = respostas(i["body"])
-        if "pull_request" in i or "Como você me achou?" not in r or i["user"]["login"] in lista:
+        if "pull_request" in i or "origem" not in r or i["user"]["login"] in lista:
             continue
         vieram[origem(r)] += 1
-        if "[x]" in r.get("Posso te mostrar no grafo?", "").lower():
-            no = r.get("Em qual nó da minha mente você se conecta?", "").split(" / ")[0]
+        if "[x]" in r.get("mostrar", "").lower():
+            no = r.get("tema", "").split(" / ")[0]
+            no = NOS_PT.get(no, no)
             lista[i["user"]["login"]] = no if no in NOS else "dados"
     nos = list(lista.items())[:MAXIMO]
     vazios = -len(nos) % VAGAS_POR_LINHA or (0 if nos else VAGAS_POR_LINHA)
@@ -340,7 +351,7 @@ def desenha_visitas(nos, idioma):
         q.poe(x - w / 2 + 1, y0, x + w / 2 - 1, y0 + h, item)
     return q, "\n".join(linha(
         q.fatia((login or f"vaga-{n}-{k}") + fim, w * k, h * n, w, h,
-                f"https://github.com/{login}" if login else FORMULARIO, f"@{login}" if login else oi)
+                f"https://github.com/{login}" if login else FORMULARIOS[idioma], f"@{login}" if login else oi)
         for k, (login, _) in enumerate(nos[n * VAGAS_POR_LINHA:(n + 1) * VAGAS_POR_LINHA])) for n in range(fileiras))
 
 
@@ -348,15 +359,19 @@ def recebe():
     """Visita nova: põe as etiquetas e agradece. Nada vai para o README ainda."""
     issue = json.loads(Path(os.environ["GITHUB_EVENT_PATH"]).read_text(encoding="utf-8"))["issue"]
     r = respostas(issue["body"])
-    if "Como você me achou?" not in r:
+    if "origem" not in r:
         print("Não é uma visita.")
         return
     api(f"repos/{REPO}/issues/{issue['number']}/labels", {"labels": ["visita", f"veio: {origem(r)}"]})
-    api(f"repos/{REPO}/issues/{issue['number']}/comments", {"body": (
-        "💙 Que bom ter você por aqui! Sua visita foi registrada, e a Roberta vai ler o seu recado.\n\n"
-        "Se você marcou que pode aparecer, sua foto entra no grafo assim que ela aprovar.\n\n"
-        "_Your visit was recorded. If you agreed to appear, your photo joins the graph once Roberta approves it._\n\n"
-        "<sub>🤖 Mensagem automática / Automatic message</sub>")})
+    if "How did you find me?" in issue["body"]:
+        recado = ("💙 So glad you stopped by! Your visit was recorded, and Roberta will read your message.\n\n"
+                  "If you agreed to appear, your photo joins the graph once she approves it.\n\n"
+                  "<sub>🤖 Automatic message</sub>")
+    else:
+        recado = ("💙 Que bom ter você por aqui! Sua visita foi registrada, e a Roberta vai ler o seu recado.\n\n"
+                  "Se você marcou que pode aparecer, sua foto entra no grafo assim que ela aprovar.\n\n"
+                  "<sub>🤖 Mensagem automática</sub>")
+    api(f"repos/{REPO}/issues/{issue['number']}/comments", {"body": recado})
     print("Visita registrada.")
 
 
