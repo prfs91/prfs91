@@ -1,0 +1,79 @@
+name: "🌱 Livro de visitas / Guestbook"
+description: "Deixe um oi e vire um nó do meu grafo / Say hi and become a node in my graph"
+title: "🌱 Visita / Visit"
+labels: ["visita"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        ### Oi, que bom ter você aqui! 💙
+        Quero saber quem veio e o que te trouxe. Leva um minuto.
+
+        ⚠️ **Tudo o que você escrever aqui fica público no GitHub.** Para falar de vaga ou de algo particular, prefira o [e-mail](mailto:robertaferreira.ec@gmail.com).
+
+        _Hi, so glad you're here! **Everything you write here is public on GitHub.** For jobs or anything private, please [email me](mailto:robertaferreira.ec@gmail.com)._
+
+  - type: dropdown
+    id: origem
+    attributes:
+      label: Como você me achou? / How did you find me?
+      options:
+        - "🔗 Publicação ou perfil no LinkedIn / LinkedIn post or profile"
+        - "💻 Um commit, issue ou pull request / A commit, issue or pull request"
+        - "📦 Um dos meus projetos / One of my projects"
+        - "🗣️ Recomendação de alguém / Someone recommended me"
+        - "🎓 UFPA, Espaço Droid ou evento / University or event"
+        - "🔎 Pesquisa / Search"
+        - "✨ Outro caminho / Another way"
+    validations:
+      required: true
+
+  - type: input
+    id: detalhe
+    attributes:
+      label: Qual foi? / Which one?
+      description: "O post, o commit, o projeto ou quem me indicou / The post, commit, project or who recommended me"
+      placeholder: "Ex.: o detector de deadlock"
+
+  - type: dropdown
+    id: motivo
+    attributes:
+      label: O que te trouxe? / What brings you here?
+      multiple: true
+      options:
+        - "👋 Só dar um oi / Just saying hi"
+        - "📊 Trocar ideia sobre dados e IA / Talk about data and AI"
+        - "🤖 Robótica, Arduino e ESP32 / Robotics"
+        - "♿ Acessibilidade e inclusão / Accessibility and inclusion"
+        - "🧠 Neurodivergência / Neurodivergence"
+        - "🌱 Aprender junto / Learn together"
+        - "💼 Trabalho ou parceria / Work or partnership"
+    validations:
+      required: true
+
+  - type: dropdown
+    id: no
+    attributes:
+      label: Em qual nó da minha mente você se conecta? / Which node of my mind do you connect with?
+      options:
+        - "matemática / math"
+        - "dados / data"
+        - "IA / AI"
+        - "inclusão / inclusion"
+        - "sensores / sensors"
+        - "robótica / robotics"
+    validations:
+      required: true
+
+  - type: textarea
+    id: recado
+    attributes:
+      label: Deixe um recado / Leave a message
+      placeholder: "Conta o que te chamou atenção, uma ideia ou só um oi 💙"
+
+  - type: checkboxes
+    id: mostrar
+    attributes:
+      label: Posso te mostrar no grafo? / May I show you in the graph?
+      options:
+        - label: "Sim, pode mostrar minha foto, meu usuário e o nó que escolhi / Yes, you can show my photo, username and chosen node"

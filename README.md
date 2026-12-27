@@ -1,4 +1,6 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:6495ED,50:8A2BE2,100:009688&height=110&section=header" width="100%" alt="" />
+<img src="assets/banner.svg" width="100%" alt="Roberta Ferreira, @prfs91: Engenharia de Dados, robótica e impacto social. Um grafo liga matemática, dados, IA, inclusão, sensores e robótica.">
+
+<p align="center"><kbd>🇧🇷 Português</kbd> <a href="README.en.md"><kbd>🇺🇸 English</kbd></a></p>
 
 <div align="center">
   <h2> 🌈 Bem-vindo(a) ao caos com lógica! 💻 </h2>
@@ -16,8 +18,8 @@
 </div>
 
 <div align="center">
-    <img src="https://img.shields.io/badge/Acessibilidade-Inclusão-009688" alt="Acessibilidade e inclusão" />
-    <img src="https://img.shields.io/badge/Neurodivergent-pride-blueviolet" alt="Neurodivergent pride" />
+    <img src="assets/selos/acessibilidade.svg" alt="Acessibilidade e inclusão" />
+    <img src="assets/selos/neurodivergent.svg" alt="Neurodivergent pride" />
     <a href="https://github.com/prfs91">
         <img src="https://komarev.com/ghpvc/?username=prfs91&color=blue&style=flat" alt="Visitas ao perfil">
     </a>
@@ -30,13 +32,15 @@
 | ⚡ | Se você só tem 30 segundos |
 | :---: | :--- |
 | 🎯&nbsp;**Busco** | Estágio em **Engenharia de Dados**, de preferência onde dados encontram hardware: IoT, sensores e automação |
-| 🤖&nbsp;**Agora** | Bolsista no **Espaço Droid (UFPA)**, laboratório de robótica de baixo custo, com Arduino e ESP32 |
+| 🤖&nbsp;**Agora** | Curso **Engenharia da Computação** na **UFPA, campus Tucuruí**, e sou bolsista no **Espaço Droid**, laboratório de robótica de baixo custo, com Arduino e ESP32 |
+| 🎓&nbsp;**Formação** | Licenciatura em **Matemática** (UFMS, 2022) e pós-graduação em **Engenharia de Dados e IA** (Anhanguera, 2026) |
 | 📊&nbsp;**Já&nbsp;fiz** | Pipeline com **850 mil registros** do IBGE, telemetria de hardware com **121 logs** e um detector de *deadlock* em equipe |
-| 📍&nbsp;**Onde** | Tucuruí, Pará · PcD · português nativo e inglês intermediário |
+| 🗓️&nbsp;**Posso** | **Remoto**, ou híbrido se for em **Tucuruí**. No remoto por entregas, rendo mais **à noite**. De manhã, funciono melhor **a partir das 10h**, e começo mais cedo quando precisa. À tarde, tenho aula presencial na UFPA |
+| 📍&nbsp;**Onde** | Tucuruí, Pará (UTC-3) · PcD · português nativo e inglês intermediário |
 
-<a href="https://www.linkedin.com/in/robertaferreira91/"><img src="https://img.shields.io/badge/LinkedIn-robertaferreira91-6495ED?style=for-the-badge" alt="LinkedIn de Roberta Ferreira"></a>
-<a href="mailto:robertaferreira.ec@gmail.com"><img src="https://img.shields.io/badge/E--mail-me_chama-8A2BE2?style=for-the-badge" alt="Enviar e-mail para Roberta"></a>
-<a href="#projetos-com-proposito"><img src="https://img.shields.io/badge/Projetos-ver_agora-009688?style=for-the-badge" alt="Ir para os projetos"></a>
+<a href="https://www.linkedin.com/in/robertaferreira91/"><img src="assets/selos/linkedin.svg" alt="LinkedIn de Roberta Ferreira"></a>
+<a href="mailto:robertaferreira.ec@gmail.com"><img src="assets/selos/email.svg" alt="Enviar e-mail para Roberta"></a>
+<a href="#projetos-com-proposito"><img src="assets/selos/projetos.svg" alt="Ir para os projetos"></a>
 
 </div>
 
@@ -56,8 +60,10 @@
     <a href="#projetos-com-proposito"><kbd>🚀 Projetos com Propósito</kbd></a>
     <a href="#quem-constroi-comigo"><kbd>🤝 Quem constrói comigo</kbd></a>
     <a href="#estatisticas-e-linguagens"><kbd>📊 Estatísticas</kbd></a>
+    <a href="#livro-de-visitas"><kbd>🌱 Livro de visitas</kbd></a>
     <a href="#observacoes-finais"><kbd>📌 Observações finais</kbd></a>
     <a href="#vamos-conversar"><kbd>☕ Vamos conversar?</kbd></a>
+    <a href="#inspiracoes"><kbd>✨ Inspirações</kbd></a>
 </p>
 
 ---
@@ -72,7 +78,7 @@
 
 ✨ Oi, eu sou a **Pamella Roberta Ferreira da Silva** — mas pode me chamar de **Roberta**.
 
-Sou uma engenheira de dados & IA em formação, com alma de matemática e coração voltado para impacto social.
+Sou formada em Matemática, pós-graduada em Engenharia de Dados e IA e estudante de Engenharia da Computação, com alma de matemática e coração voltado para impacto social.
 Mas eu sou mais que meus certificados.
 
 🌈 **Sou autista, tenho TDAH**, e isso molda minha forma de pensar, criar e me conectar com o mundo.
@@ -115,12 +121,29 @@ Mais do que saber Python, SQL, Airflow, Spark, Databricks, Power BI, dbt, Docker
 
 - 🔭 Em busca de **estágio** em **Engenharia de Dados**, de preferência em projetos que unam **dados e hardware** (IoT, sensores e automação). Dados abertos e impacto social também me ganham fácil
 - 📚 Formações:
-  - 🎓 Graduação em **Engenharia da Computação**, UFPA (previsão de conclusão: 2030)
-  - 🎓 Pós-graduação em **Engenharia de Dados e Inteligência Artificial**, Anhanguera (concluído em: 2026)
+  - 🎓 Graduação em **Engenharia da Computação**, UFPA, campus Tucuruí (cursando, previsão de conclusão: 2030)
+  - 🎓 Pós-graduação em **Engenharia de Dados e Inteligência Artificial**, Anhanguera (concluída em: janeiro de 2026)
   - 🎓 Técnico em **Administração**, Escola Técnica FAT (concluído em: 2025)
-  - 🎓 **Licenciatura em Matemática**, UFMS (concluído em: 2022)
+  - 🎓 **Licenciatura em Matemática**, UFMS (concluída em: 2022)
 - 👩‍🔧 Foco em **desenvolvimento de sistemas, organização de dados e acessibilidade**
 - 🧠 Interesses: Python, PostgreSQL, Django, BI, DataOps, robótica e Tech for Good
+
+<details>
+<summary><strong>📖 O que estudei na pós em Engenharia de Dados e IA (concluída em janeiro de 2026)</strong></summary>
+<br>
+
+| Módulo | O que vi |
+| :--- | :--- |
+| 🗄️ **Banco de Dados Relacional e Big Data** | Modelagem e grandes volumes de dados |
+| 🐍 **Processamento de Dados** | Python e Apache Spark, *pipelines* e ETL |
+| ☁️ **Arquitetura de Dados em Cloud** | AWS, Azure e GCP |
+| 🔁 **MLOps** | Modelos preditivos, do treinamento à produção, com MLflow |
+| 🛡️ **Governança de Dados** | Segurança, *compliance* e dados sensíveis |
+| 🧠 **Engenharia de LLMs** | Grandes modelos de linguagem |
+
+Na prática: **Databricks, Airflow, dbt Core, Power BI e MLflow**. Anhanguera, de janeiro de 2025 a janeiro de 2026.
+
+</details>
 
 ---
 
@@ -143,7 +166,7 @@ Mais do que saber Python, SQL, Airflow, Spark, Databricks, Power BI, dbt, Docker
 | :--- | :--- | :--- |
 | 📐 2019 | **UFMS** | Monitora de Matemática |
 | 🎲 2017 – 2018 | **PET Matemática · UFMS** | Bolsista: jogos educativos e robótica para ensinar matemática |
-| 🏆 2012 – 2013 | **UFMS** | Bolsista de extensão: sites das disciplinas de Banco de Dados e Gestão de Projetos, programas em Java e um trabalho sobre ferramentas CASE que levou o **1º lugar em Ciências Exatas e da Terra na I FECITEL** |
+| 🏆 2012 – 2013 | **UFMS** | Bolsista de extensão: sites das disciplinas de Banco de Dados e Gestão de Projetos, programas em Java e um resumo expandido sobre ferramentas CASE, com apresentação de banner, que levou o **1º lugar em Ciências Exatas e da Terra na I FECITEL** |
 | 🖥️ 2009 – 2011 | **Cyber Night e Pipeline Eventos** | Atendente e técnica em informática |
 
 </details>
@@ -240,7 +263,7 @@ Mais do que saber Python, SQL, Airflow, Spark, Databricks, Power BI, dbt, Docker
     <h3 id="projetos-com-proposito">🚀 Projetos com Propósito</h3>
 </div>
 
-Desenvolvo, de forma voluntária, o [**VolunteerCodeCarajas**](https://github.com/prfs91/VolunteerCodeCarajas), um sistema de gestão e inclusão digital criado para apoiar a **Associação Carajás de Pessoas com Deficiência**, em Tucuruí-PA.  
+Desenvolvo, de forma voluntária, o [**VolunteerCodeCarajas**](https://github.com/prfs91/VolunteerCodeCarajas) <!--estrelas:VolunteerCodeCarajas--><kbd>⭐ 14</kbd><!--/estrelas-->, um sistema de gestão e inclusão digital criado para apoiar a **Associação Carajás de Pessoas com Deficiência**, em Tucuruí-PA.  
 > _“A tecnologia não tem fronteiras, assim como a inclusão e o conhecimento.”_  
 
 O sistema é construído **do zero**, com foco em:
@@ -253,7 +276,7 @@ O sistema é construído **do zero**, com foco em:
 
 Esse projeto é meu espaço de **aprendizado prático, impacto social e superação pessoal**.
 
-🌱 **Retomado em dezembro de 2026.** O cadastro de associados foi o primeiro módulo, e o que vem depois está todo planejado nas [issues](https://github.com/prfs91/VolunteerCodeCarajas/issues). Quer ajudar? Me chama no [LinkedIn](https://www.linkedin.com/in/robertaferreira91/) ou por [e-mail](mailto:robertaferreira.ec@gmail.com).
+🌱 **Voltei a programar nele em dezembro de 2026.** O cadastro de associados foi o primeiro módulo, e o que vem depois está todo planejado nas [issues](https://github.com/prfs91/VolunteerCodeCarajas/issues). Por enquanto sigo sozinha no código: a entrada de novos colaboradores está pausada.
 
 <br>
 
@@ -261,20 +284,50 @@ Esse projeto é meu espaço de **aprendizado prático, impacto social e superaç
     <h4>🧪 Outros nós do meu grafo</h4>
 </div>
 
-| Projeto | O que tem de interessante |
-| :--- | :--- |
-| 🌳 [**mapa-da-arvore-dfs-bfs**](https://github.com/prfs91/mapa-da-arvore-dfs-bfs)<br><!--estrelas:mapa-da-arvore-dfs-bfs--><kbd>⭐ 2</kbd><!--/estrelas--> | Busca em profundidade e em largura lado a lado, desenhadas passo a passo. Documentação em três versões: inglês, português do Brasil e de Portugal |
-| 🌡️ [**aoc-empirical-benchmark**](https://github.com/prfs91/aoc-empirical-benchmark)<br><!--estrelas:aoc-empirical-benchmark--><kbd>⭐ 0</kbd><!--/estrelas--> | Quanto um processador entrega quando esquenta? Um *pipeline* em Python consolida **121 logs** de sensores e reduz **869 variáveis a 25** para comparar desempenho, energia e temperatura |
-| 🏭 [**mineracao-dados-pib-municipios**](https://github.com/prfs91/mineracao-dados-pib-municipios)<br><!--estrelas:mineracao-dados-pib-municipios--><kbd>⭐ 0</kbd><!--/estrelas--> | **850 mil registros** do IBGE (2002–2023) para responder: com quem Tucuruí se parece? Mais com cidades que também têm usina, em outros estados, do que com as vizinhas |
-| 🔒 [**rag-deadlock-dfs-detector**](https://github.com/prfs91/rag-deadlock-dfs-detector)<br><!--estrelas:rag-deadlock-dfs-detector--><kbd>⭐ 0</kbd><!--/estrelas--> | Detector de *deadlock* que acha o ciclo e desenha o grafo. Trabalho de seis pessoas, com issues, branches, revisão de *pull requests* e **7 de 7 casos aprovados** |
-| 🩺 [**diabetes-decision-tree-study**](https://github.com/prfs91/diabetes-decision-tree-study)<br><!--estrelas:diabetes-decision-tree-study--><kbd>⭐ 0</kbd><!--/estrelas--> | Árvores de decisão com profundidade controlada contra árvores de crescimento livre, comparadas por AUC e *recall* |
+<table>
+  <tr>
+    <td width="50%" valign="top" align="center">
+      <a href="https://github.com/prfs91/mapa-da-arvore-dfs-bfs"><img src="assets/vitrine/dfs-bfs.png" width="100%" alt="Duas árvores comparam a ordem de visita da busca em profundidade e da busca em largura"></a><br>
+      🌳 <a href="https://github.com/prfs91/mapa-da-arvore-dfs-bfs"><strong>mapa-da-arvore-dfs-bfs</strong></a> <!--estrelas:mapa-da-arvore-dfs-bfs--><kbd>⭐ 2</kbd><!--/estrelas--><br>
+      <sub>Busca em profundidade e em largura lado a lado, desenhadas passo a passo. Documentação em três versões: inglês, português do Brasil e de Portugal</sub>
+    </td>
+    <td width="50%" valign="top" align="center">
+      <a href="https://github.com/prfs91/aoc-empirical-benchmark"><img src="assets/vitrine/benchmark.png" width="100%" alt="Gráfico de barras compara a frequência de operação de três processadores de 15, 45 e 125 watts"></a><br>
+      🌡️ <a href="https://github.com/prfs91/aoc-empirical-benchmark"><strong>aoc-empirical-benchmark</strong></a> <!--estrelas:aoc-empirical-benchmark--><kbd>⭐ 0</kbd><!--/estrelas--><br>
+      <sub>Quanto um processador entrega quando esquenta? Um <em>pipeline</em> em Python consolida <strong>121 logs</strong> de sensores e reduz <strong>869 variáveis a 25</strong> para comparar desempenho, energia e temperatura</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top" align="center">
+      <a href="https://github.com/prfs91/mineracao-dados-pib-municipios"><img src="assets/vitrine/pib-municipios.png" width="100%" alt="Gráfico de dispersão agrupa os municípios brasileiros e destaca Tucuruí e outras cidades com usina hidrelétrica"></a><br>
+      🏭 <a href="https://github.com/prfs91/mineracao-dados-pib-municipios"><strong>mineracao-dados-pib-municipios</strong></a> <!--estrelas:mineracao-dados-pib-municipios--><kbd>⭐ 0</kbd><!--/estrelas--><br>
+      <sub><strong>850 mil registros</strong> do IBGE (2002–2023) para responder: com quem Tucuruí se parece? Mais com cidades que também têm usina hidrelétrica, em outros estados, do que com as vizinhas</sub>
+    </td>
+    <td width="50%" valign="top" align="center">
+      <a href="https://github.com/prfs91/rag-deadlock-dfs-detector"><img src="assets/vitrine/deadlock.png" width="100%" alt="Grafo de processos e recursos com o ciclo do deadlock destacado em vermelho"></a><br>
+      🔒 <a href="https://github.com/prfs91/rag-deadlock-dfs-detector"><strong>rag-deadlock-dfs-detector</strong></a> <!--estrelas:rag-deadlock-dfs-detector--><kbd>⭐ 0</kbd><!--/estrelas--><br>
+      <sub>Detector de <em>deadlock</em> que acha o ciclo e desenha o grafo. Trabalho de seis pessoas, com issues, branches, revisão de <em>pull requests</em> e <strong>7 de 7 casos de teste aprovados</strong></sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top" align="center">
+      <a href="https://github.com/prfs91/diabetes-decision-tree-study"><img src="assets/vitrine/diabetes.png" width="100%" alt="Gráfico de barras com acurácia, precisão, recall e F1 de quatro árvores de decisão"></a><br>
+      🩺 <a href="https://github.com/prfs91/diabetes-decision-tree-study"><strong>diabetes-decision-tree-study</strong></a> <!--estrelas:diabetes-decision-tree-study--><kbd>⭐ 0</kbd><!--/estrelas--><br>
+      <sub>Árvores de decisão com profundidade controlada contra árvores de crescimento livre, comparadas por AUC e <em>recall</em></sub>
+    </td>
+    <td width="50%" valign="top" align="center">
+      <a href="https://github.com/prfs91/TrackMaster-ESP32"><img src="assets/vitrine/robo-em-construcao.svg" width="100%" alt="Desenho de um robô seguidor de linha na pista"></a><br>
+      🏎️ <a href="https://github.com/prfs91/TrackMaster-ESP32"><strong>TrackMaster-ESP32</strong></a> <!--estrelas:TrackMaster-ESP32--><kbd>⭐ 0</kbd><!--/estrelas--><br>
+      <sub>Robô seguidor de linha com ESP32, codinome <em>Robozinho Mil Grau</em> (em construção, foto em breve)</sub>
+    </td>
+  </tr>
+</table>
 
 <details>
 <summary><strong>🔎 Em construção e outros cantinhos</strong></summary>
 <br>
 
 - 👾 [**space-invaders-oop**](https://github.com/prfs91/space-invaders-oop): Space Invaders em Java/Swing para praticar orientação a objetos (em desenvolvimento)
-- 🏎️ [**TrackMaster-ESP32**](https://github.com/prfs91/TrackMaster-ESP32): robô seguidor de linha com ESP32, codinome *Robozinho Mil Grau* (começando)
 - 📡 [**transistor-de-fronteira-camtuc**](https://github.com/prfs91/transistor-de-fronteira-camtuc): meu diário vivo da graduação na UFPA, com exercícios em C e Python
 - 🤯 [**neuronio-sem-cache**](https://github.com/prfs91/neuronio-sem-cache): caos organizado da pós em Engenharia de Dados e IA
 
@@ -286,119 +339,15 @@ Esse projeto é meu espaço de **aprendizado prático, impacto social e superaç
     <h3 id="quem-constroi-comigo">🤝 Quem constrói comigo</h3>
 </div>
 
-Se minha mente é um grafo, estas são as pessoas que viraram conexão. Cada nó tem link: pode clicar e conhecer os projetos e as pessoas. Depois do grafo, os projetos vêm em ordem de estrelas. 💙
-
-```mermaid
-%%{init: {"flowchart": {"nodeSpacing": 14, "rankSpacing": 90}}}%%
-flowchart LR
-    R(("🌈<br/>Roberta"))
-
-    R ==> V["🌱 VolunteerCodeCarajas"]
-    R ==> M["🌳 mapa-da-arvore"]
-    R ==> D["🔒 rag-deadlock"]
-    R ==> A["🌡️ aoc-benchmark"]
-
-    V --- mila(["Camylla"])
-    M --- gabriel(["Gabriel"])
-    M --- manu(["Manuela"])
-    M --- rafa(["Rafaela"])
-    D & A --- time
-    subgraph time [" "]
-        cinara(["Cinara"])
-        nicolas(["Nicolas"])
-        leandro(["Leandro"])
-        raony(["Raony"])
-        nauan(["Nauan"])
-    end
-
-    click R href "https://github.com/prfs91" "Perfil da Roberta" _blank
-    click V href "https://github.com/prfs91/VolunteerCodeCarajas" "Abrir projeto" _blank
-    click M href "https://github.com/prfs91/mapa-da-arvore-dfs-bfs" "Abrir projeto" _blank
-    click D href "https://github.com/prfs91/rag-deadlock-dfs-detector" "Abrir projeto" _blank
-    click A href "https://github.com/prfs91/aoc-empirical-benchmark" "Abrir projeto" _blank
-    click mila href "https://github.com/camylla-ops" "Perfil da Camylla" _blank
-    click gabriel href "https://github.com/Decaltlon" "Perfil do Gabriel" _blank
-    click manu href "https://github.com/baduizManu" "Perfil da Manuela" _blank
-    click rafa href "https://github.com/Rafaela-Portilho" "Perfil da Rafaela" _blank
-    click cinara href "https://github.com/ciinara" "Perfil da Cinara" _blank
-    click nicolas href "https://github.com/Nico885-svg" "Perfil do Nicolas" _blank
-    click leandro href "https://github.com/Vitorioln" "Perfil do Leandro" _blank
-    click raony href "https://github.com/rahoneeeh" "Perfil do Raony" _blank
-    click nauan href "https://github.com/Nauanx1" "Perfil do Nauan" _blank
-
-    classDef eu fill:#8A2BE2,stroke:#C9A7F5,color:#ffffff
-    classDef projeto fill:#2F5FB3,stroke:#9DBBF2,color:#ffffff
-    classDef gente fill:#00796B,stroke:#7FD1C7,color:#ffffff
-    class R eu
-    class V,M,D,A projeto
-    class mila,gabriel,manu,rafa,cinara,nicolas,leandro,raony,nauan gente
-    style time fill:none,stroke:#7FD1C7,stroke-dasharray:4 4
-```
+Se minha mente é um grafo, estas são as pessoas que viraram conexão. Clica na foto para conhecer cada uma. 💙
 
 <div align="center">
-
-<h4>🌱 <a href="https://github.com/prfs91/VolunteerCodeCarajas">VolunteerCodeCarajas</a> <!--estrelas:VolunteerCodeCarajas--><kbd>⭐ 14</kbd><!--/estrelas--></h4>
-
-<table>
-  <tr>
-    <td align="center" valign="top" width="160">
-      <a href="https://github.com/camylla-ops"><img src="https://avatars.githubusercontent.com/u/57633650?s=140" width="70" height="70" alt="Foto de Camylla no GitHub"><br><strong>Camylla (Mila)</strong></a><br>
-      <sub>guia de clonagem do projeto</sub>
-    </td>
-  </tr>
-</table>
-
-<h4>🌳 <a href="https://github.com/prfs91/mapa-da-arvore-dfs-bfs">mapa-da-arvore-dfs-bfs</a> <!--estrelas:mapa-da-arvore-dfs-bfs--><kbd>⭐ 2</kbd><!--/estrelas--></h4>
-
-<table>
-  <tr>
-    <td align="center" valign="top" width="160">
-      <a href="https://github.com/Decaltlon"><img src="https://avatars.githubusercontent.com/Decaltlon?s=140" width="70" height="70" alt="Foto de Gabriel no GitHub"><br><strong>Gabriel Batista</strong></a>
-    </td>
-    <td align="center" valign="top" width="160">
-      <a href="https://github.com/baduizManu"><img src="https://avatars.githubusercontent.com/baduizManu?s=140" width="70" height="70" alt="Foto de Manuela no GitHub"><br><strong>Manuela Ferreira</strong></a>
-    </td>
-    <td align="center" valign="top" width="160">
-      <a href="https://github.com/Rafaela-Portilho"><img src="https://avatars.githubusercontent.com/Rafaela-Portilho?s=140" width="70" height="70" alt="Foto de Rafaela no GitHub"><br><strong>Rafaela Pinto</strong></a>
-    </td>
-  </tr>
-</table>
-
-<h4>🔒 <a href="https://github.com/prfs91/rag-deadlock-dfs-detector">rag-deadlock-dfs-detector</a> <!--estrelas:rag-deadlock-dfs-detector--><kbd>⭐ 0</kbd><!--/estrelas--> e 🌡️ <a href="https://github.com/prfs91/aoc-empirical-benchmark">aoc-empirical-benchmark</a> <!--estrelas:aoc-empirical-benchmark--><kbd>⭐ 0</kbd><!--/estrelas--></h4>
-
-<p><sub>A mesma equipe nos dois. Embaixo de cada nome, a parte de cada um no detector de <em>deadlock</em>.</sub></p>
-
-<table>
-  <tr>
-    <td align="center" valign="top" width="150">
-      <a href="https://github.com/ciinara"><img src="https://avatars.githubusercontent.com/u/215228614?s=140" width="70" height="70" alt="Foto de Cinara no GitHub"><br><strong>Cinara Oliveira</strong></a><br>
-      <sub>leitura e validação da entrada</sub>
-    </td>
-    <td align="center" valign="top" width="150">
-      <a href="https://github.com/Nico885-svg"><img src="https://avatars.githubusercontent.com/u/292212508?s=140" width="70" height="70" alt="Foto de Nicolas no GitHub"><br><strong>Nicolas Martins</strong></a><br>
-      <sub>motor da busca em profundidade</sub>
-    </td>
-    <td align="center" valign="top" width="150">
-      <a href="https://github.com/Vitorioln"><img src="https://avatars.githubusercontent.com/u/262035625?s=140" width="70" height="70" alt="Foto de Leandro no GitHub"><br><strong>Leandro Vitório</strong></a><br>
-      <sub>isolamento dos ciclos</sub>
-    </td>
-    <td align="center" valign="top" width="150">
-      <a href="https://github.com/rahoneeeh"><img src="https://avatars.githubusercontent.com/u/294894058?s=140" width="70" height="70" alt="Foto de Raony no GitHub"><br><strong>Raony Capela</strong></a><br>
-      <sub>desenho do grafo sem colisões</sub>
-    </td>
-    <td align="center" valign="top" width="150">
-      <a href="https://github.com/Nauanx1"><img src="https://avatars.githubusercontent.com/u/278500513?s=140" width="70" height="70" alt="Foto de Nauan no GitHub"><br><strong>Nauan Christo</strong></a><br>
-      <sub>casos de teste e gabarito</sub>
-    </td>
-  </tr>
-</table>
-
-<h4>🩺 <a href="https://github.com/prfs91/diabetes-decision-tree-study">diabetes-decision-tree-study</a> <!--estrelas:diabetes-decision-tree-study--><kbd>⭐ 0</kbd><!--/estrelas--></h4>
-
-<p><strong>Fabricio Baia Vasconcelos</strong>, minha dupla no estudo</p>
-
-✨ **Tem um espaço aqui com o seu nome.** Escolhe uma [issue](https://github.com/prfs91/VolunteerCodeCarajas/issues) e vem comigo.
-
+<!--grafo:inicio-->
+<div><a href="https://github.com/prfs91"><img src="assets/grafo/topo.svg" align="top" width="100%" alt="Roberta"></a></div>
+<div><a href="https://github.com/prfs91/VolunteerCodeCarajas"><img src="assets/grafo/projeto-VolunteerCodeCarajas.svg" align="top" width="23.266%" alt="VolunteerCodeCarajas"></a><a href="https://github.com/prfs91/mapa-da-arvore-dfs-bfs"><img src="assets/grafo/projeto-mapa-da-arvore-dfs-bfs.svg" align="top" width="24.133%" alt="mapa-da-arvore-dfs-bfs"></a><a href="https://github.com/prfs91/rag-deadlock-dfs-detector"><img src="assets/grafo/projeto-rag-deadlock-dfs-detector.svg" align="top" width="26.733%" alt="rag-deadlock-dfs-detector"></a><a href="https://github.com/prfs91/aoc-empirical-benchmark"><img src="assets/grafo/projeto-aoc-empirical-benchmark.svg" align="top" width="25.866%" alt="aoc-empirical-benchmark"></a></div>
+<div><a href="https://github.com/camylla-ops"><img src="assets/grafo/pessoa-camylla-ops.svg" align="top" width="11.111%" alt="Camylla" title="Camylla: guia de clonagem do projeto"></a><a href="https://github.com/Decaltlon"><img src="assets/grafo/pessoa-Decaltlon.svg" align="top" width="11.111%" alt="Gabriel"></a><a href="https://github.com/baduizManu"><img src="assets/grafo/pessoa-baduizManu.svg" align="top" width="11.111%" alt="Manuela"></a><a href="https://github.com/Rafaela-Portilho"><img src="assets/grafo/pessoa-Rafaela-Portilho.svg" align="top" width="11.111%" alt="Rafaela"></a><a href="https://github.com/ciinara"><img src="assets/grafo/pessoa-ciinara.svg" align="top" width="11.111%" alt="Cinara" title="Cinara: leitura e validação da entrada"></a><a href="https://github.com/Nico885-svg"><img src="assets/grafo/pessoa-Nico885-svg.svg" align="top" width="11.111%" alt="Nicolas" title="Nicolas: motor da busca em profundidade"></a><a href="https://github.com/Vitorioln"><img src="assets/grafo/pessoa-Vitorioln.svg" align="top" width="11.111%" alt="Leandro" title="Leandro: isolamento dos ciclos"></a><a href="https://github.com/rahoneeeh"><img src="assets/grafo/pessoa-rahoneeeh.svg" align="top" width="11.111%" alt="Raony" title="Raony: desenho do grafo sem colisões"></a><a href="https://github.com/Nauanx1"><img src="assets/grafo/pessoa-Nauanx1.svg" align="top" width="11.111%" alt="Nauan" title="Nauan: casos de teste e gabarito"></a></div>
+<!--grafo:fim-->
+<p><sub>🩺 No <a href="https://github.com/prfs91/diabetes-decision-tree-study">diabetes-decision-tree-study</a>, minha dupla foi <strong>Fabricio Baia Vasconcelos</strong>.</sub></p>
 </div>
 
 ---
@@ -412,6 +361,32 @@ flowchart LR
   <br>
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=prfs91&theme=github_dark" alt="Estatísticas do GitHub">
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=prfs91&theme=github_dark" alt="Linguagens mais usadas por repositório">
+  <br><br>
+  <img src="https://raw.githubusercontent.com/prfs91/prfs91/output/robo.svg" width="100%" alt="Um robô seguidor de linha percorre as minhas contribuições do último ano e carrega a bateria com cada uma">
+  <p><sub>🤖 Aqui não tem cobrinha: a pista é desenhada pelos meus commits, e o robô segue a linha.</sub></p>
+</div>
+
+---
+
+<div align="center">
+    <h3 id="livro-de-visitas">🌱 Livro de visitas</h3>
+</div>
+
+<div align="center">
+
+Eu gosto de saber quem passa por aqui e o que trouxe cada pessoa: um post, um commit, uma indicação ou pura curiosidade.<br>
+Escolhe em qual nó da minha mente você se conecta, deixa um oi e entra para o grafo.
+
+<!--visitas:inicio-->
+<div><a href="https://github.com/prfs91/prfs91/issues/new?template=livro-de-visitas.yml"><img src="assets/visitas/vaga-0-0.svg" align="top" width="16.666%" alt="Deixar um oi"></a><a href="https://github.com/prfs91/prfs91/issues/new?template=livro-de-visitas.yml"><img src="assets/visitas/vaga-0-1.svg" align="top" width="16.666%" alt="Deixar um oi"></a><a href="https://github.com/prfs91/prfs91/issues/new?template=livro-de-visitas.yml"><img src="assets/visitas/vaga-0-2.svg" align="top" width="16.666%" alt="Deixar um oi"></a><a href="https://github.com/prfs91/prfs91/issues/new?template=livro-de-visitas.yml"><img src="assets/visitas/vaga-0-3.svg" align="top" width="16.666%" alt="Deixar um oi"></a><a href="https://github.com/prfs91/prfs91/issues/new?template=livro-de-visitas.yml"><img src="assets/visitas/vaga-0-4.svg" align="top" width="16.666%" alt="Deixar um oi"></a><a href="https://github.com/prfs91/prfs91/issues/new?template=livro-de-visitas.yml"><img src="assets/visitas/vaga-0-5.svg" align="top" width="16.666%" alt="Deixar um oi"></a></div>
+<!--visitas:fim-->
+
+<br>
+
+<a href="https://github.com/prfs91/prfs91/issues/new?template=livro-de-visitas.yml"><img src="assets/botoes/oi.svg" height="38" alt="Deixar um oi"></a>
+
+<sub>O recado fica público no GitHub. Se for sobre vaga, me chama por <a href="mailto:robertaferreira.ec@gmail.com">e-mail</a>.</sub>
+
 </div>
 
 ---
@@ -457,6 +432,29 @@ flowchart LR
 
 ---
 
-**Última modificação em:** 27/12/2026 às 15:13
+<div align="center">
+    <h3 id="inspiracoes">✨ Inspirações</h3>
+</div>
+
+<div align="center">
+
+Este README nasceu das minhas ideias e de boas ideias da minha rede, adaptadas ao meu jeito. Obrigada a cada uma destas pessoas. 💜
+
+<!--inspiracoes:inicio-->
+<a href="https://github.com/Nai64"><img src="assets/inspiracoes/Nai64-pt.svg" width="32%" alt="@Nai64: desenhos próprios → meu banner"></a>
+<a href="https://github.com/OfficialCodeVoyage"><img src="assets/inspiracoes/OfficialCodeVoyage-pt.svg" width="32%" alt="@OfficialCodeVoyage: cobrinha → meu robô"></a>
+<a href="https://github.com/davinyleticia"><img src="assets/inspiracoes/davinyleticia-pt.svg" width="32%" alt="@davinyleticia: cobrinha e dois idiomas"></a>
+<a href="https://github.com/Carol42"><img src="assets/inspiracoes/Carol42-pt.svg" width="32%" alt="@Carol42: livro de visitas"></a>
+<a href="https://github.com/valmir1227"><img src="assets/inspiracoes/valmir1227-pt.svg" width="32%" alt="@valmir1227: telas dos projetos → vitrine"></a>
+<a href="https://github.com/idimetrix"><img src="assets/inspiracoes/idimetrix-pt.svg" width="32%" alt="@idimetrix: imagens reais → vitrine"></a>
+<a href="https://github.com/IagoAntunes"><img src="assets/inspiracoes/IagoAntunes-pt.svg" width="32%" alt="@IagoAntunes: versão em inglês"></a>
+<a href="https://github.com/r9drig-tech"><img src="assets/inspiracoes/r9drig-tech-pt.svg" width="32%" alt="@r9drig-tech: módulos da pós"></a>
+<!--inspiracoes:fim-->
+
+</div>
+
+---
+
+**Última modificação em:** 27/12/2026 às 15:13 (Belém, UTC-3)
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:6495ED,50:8A2BE2,100:009688&height=90&section=footer" width="100%" alt="" />
