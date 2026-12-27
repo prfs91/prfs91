@@ -13,9 +13,12 @@
       "ciinara": "Cinara", "Nico885-svg": "Nicolas", "Vitorioln": "Leandro", "rahoneeeh": "Raony", "Nauanx1": "Nauan"
     },
     "papeis": {
-      "camylla-ops": "guia de clonagem do projeto",
-      "ciinara": "leitura e validação da entrada", "Nico885-svg": "motor da busca em profundidade", "Vitorioln": "isolamento dos ciclos",
-      "rahoneeeh": "desenho do grafo sem colisões", "Nauanx1": "casos de teste e gabarito"
+      "camylla-ops": { "pt": "guia de clonagem do projeto", "en": "repository cloning guide" },
+      "ciinara": { "pt": "leitura e validação da entrada", "en": "input parsing and validation" },
+      "Nico885-svg": { "pt": "motor da busca em profundidade", "en": "depth-first search engine" },
+      "Vitorioln": { "pt": "isolamento dos ciclos", "en": "cycle isolation" },
+      "rahoneeeh": { "pt": "desenho do grafo sem colisões", "en": "collision-free graph layout" },
+      "Nauanx1": { "pt": "casos de teste e gabarito", "en": "test cases and expected results" }
     }
   },
   "inspiracoes": [
@@ -23,7 +26,7 @@
     { "login": "OfficialCodeVoyage", "pt": "cobrinha → meu robô", "en": "snake → my robot" },
     { "login": "davinyleticia", "pt": "cobrinha e dois idiomas", "en": "snake and two languages" },
     { "login": "Carol42", "pt": "livro de visitas", "en": "guestbook" },
-    { "login": "valmir1227", "pt": "telas dos projetos → vitrine", "en": "project screens → showcase" },
+    { "login": "valmir1227", "pt": "telas dos projetos → vitrine", "en": "project screenshots → showcase" },
     { "login": "idimetrix", "pt": "imagens reais → vitrine", "en": "real images → showcase" },
     { "login": "IagoAntunes", "pt": "versão em inglês", "en": "English version" },
     { "login": "r9drig-tech", "pt": "módulos da pós", "en": "postgraduate modules" }

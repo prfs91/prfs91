@@ -241,12 +241,12 @@ def grafo(total):
     linhas.append(linha(
         q.fatia(f'projeto-{p["repo"]}', a, 190, b - a, 120, f'https://github.com/{USUARIO}/{p["repo"]}', p["repo"])
         for p, a, b in zip(projetos, cortes, cortes[1:])))
-    linhas.append(linha(
+    gente = {idioma: linha(
         q.fatia(f"pessoa-{l}", passo * i, 310, passo, 220, f"https://github.com/{l}", nomes.get(l, l),
-                f"{nomes.get(l, l)}: {papeis[l]}" if l in papeis else "")
-        for i, l in enumerate(pessoas)))
+                f"{nomes.get(l, l)}: {papeis[l][idioma]}" if l in papeis else "")
+        for i, l in enumerate(pessoas)) for idioma in READMES}
     q.limpa()
-    bloco("grafo", "\n".join(linhas))
+    bloco("grafo", {idioma: "\n".join(linhas + [g]) for idioma, g in gente.items()})
     print("Grafo:", len(projetos), "projetos e", len(pessoas), "pessoas")
 
 
@@ -257,6 +257,7 @@ ORIGENS = {"🔗": "LinkedIn", "💻": "commit ou PR", "📦": "projeto", "🗣"
 ORIGENS_EN = {"commit ou PR": "commit or PR", "projeto": "project", "recomendação": "referral",
               "UFPA ou evento": "university or event", "pesquisa": "search", "outro": "other"}
 NOS = {"matemática": AZUL, "dados": "#7C8CF8", "IA": ROXO, "inclusão": VERDE, "sensores": "#38BDF8", "robótica": "#F472B6"}
+NOS_EN = {"matemática": "math", "dados": "data", "IA": "AI", "inclusão": "inclusion", "sensores": "sensors", "robótica": "robotics"}
 FORMULARIO = f"https://github.com/{REPO}/issues/new?template=livro-de-visitas.yml"
 VAGAS_POR_LINHA, MAXIMO = 6, 12
 
@@ -296,6 +297,26 @@ def visitas():
     temas = list(NOS)
     nos += [(None, temas[(len(nos) + k) % len(temas)]) for k in range(vazios)]
 
+    usados, desenhos = set(), {i: desenha_visitas(nos, i) for i in READMES}
+    for q, _ in desenhos.values():
+        usados |= q.usados
+    for q, _ in desenhos.values():
+        q.usados = usados
+        q.limpa()
+    conteudo = {i: d for i, (_, d) in desenhos.items()}
+    if vieram:
+        pt = " · ".join(f"{o} ({n})" for o, n in vieram.most_common())
+        en = " · ".join(f"{ORIGENS_EN.get(o, o)} ({n})" for o, n in vieram.most_common())
+        rodape = {"pt": f"Como chegaram até aqui: {pt}", "en": f"How they got here: {en}"}
+        conteudo = {i: f"{d}\n<p><sub>{rodape[i]}</sub></p>" for i, d in conteudo.items()}
+    bloco("visitas", conteudo)
+    print("Visitas aprovadas:", sum(vieram.values()))
+
+
+def desenha_visitas(nos, idioma):
+    """Desenha os nós no idioma do README e devolve (quadro, HTML)."""
+    en = idioma == "en"
+    fim, convite, oi = (".en", "you?", "Say hi") if en else ("", "você?", "Deixar um oi")
     w, h, fileiras = LARGURA / VAGAS_POR_LINHA, 236, len(nos) // VAGAS_POR_LINHA
     q = Quadro("visitas", h * fileiras)
     for n in range(fileiras):
@@ -304,34 +325,23 @@ def visitas():
               f'<path d="M{w / 2} {y}H{LARGURA - w / 2}" stroke="{BORDA}" stroke-width="3" stroke-dasharray="2 9" stroke-linecap="round"/>')
     for k, (login, tema) in enumerate(nos):
         x, y0, cor = w * (k % VAGAS_POR_LINHA + .5), h * (k // VAGAS_POR_LINHA), NOS[tema]
-        larg = len(tema) * 10.5 + 34
+        nome_no = NOS_EN[tema] if en else tema
+        larg = len(nome_no) * 10.5 + 34
         item = (f'<path d="M{x} {y0 + 62}V{y0 + 90}" stroke="{cor}" stroke-width="3"/>'
                 f'<rect x="{x - larg / 2:g}" y="{y0 + 24}" width="{larg:g}" height="40" rx="20" fill="#161b22" stroke="{cor}" stroke-width="2.5"/>'
-                + texto(x, y0 + 50.5, tema, 18.5, peso=600))
+                + texto(x, y0 + 50.5, nome_no, 18.5, peso=600))
         if login:
             nome = login if len(login) <= 17 else login[:16] + "…"
             item += bolinha(login, x, y0 + 137, 41, cor) + etiqueta(x, y0 + 198, "@" + nome, 16.5, cor)
         else:
             item += (f'<circle cx="{x}" cy="{y0 + 137}" r="43" fill="none" stroke="{cor}" stroke-width="3" stroke-dasharray="7 8" stroke-opacity=".75"/>'
                      f'<path d="M{x - 13} {y0 + 137}h26M{x} {y0 + 124}v26" stroke="{cor}" stroke-width="4" stroke-linecap="round"/>'
-                     + texto(x, y0 + 211, "você? · you?", 18.5, "#848d97"))
+                     + texto(x, y0 + 211, convite, 18.5, "#848d97"))
         q.poe(x - w / 2 + 1, y0, x + w / 2 - 1, y0 + h, item)
-    fileira = []
-    for n in range(fileiras):
-        fileira.append(linha(
-            q.fatia(login or f"vaga-{n}-{k}", w * k, h * n, w, h,
-                    f"https://github.com/{login}" if login else FORMULARIO, f"@{login}" if login else "Deixar um oi / Say hi")
-            for k, (login, _) in enumerate(nos[n * VAGAS_POR_LINHA:(n + 1) * VAGAS_POR_LINHA])))
-    q.limpa()
-    desenho = "\n".join(fileira)
-    if vieram:
-        pt = " · ".join(f"{o} ({n})" for o, n in vieram.most_common())
-        en = " · ".join(f"{ORIGENS_EN.get(o, o)} ({n})" for o, n in vieram.most_common())
-        bloco("visitas", {"pt": f"{desenho}\n<p><sub>Como chegaram até aqui: {pt}</sub></p>",
-                          "en": f"{desenho}\n<p><sub>How they got here: {en}</sub></p>"})
-    else:
-        bloco("visitas", desenho)
-    print("Visitas aprovadas:", sum(vieram.values()))
+    return q, "\n".join(linha(
+        q.fatia((login or f"vaga-{n}-{k}") + fim, w * k, h * n, w, h,
+                f"https://github.com/{login}" if login else FORMULARIO, f"@{login}" if login else oi)
+        for k, (login, _) in enumerate(nos[n * VAGAS_POR_LINHA:(n + 1) * VAGAS_POR_LINHA])) for n in range(fileiras))
 
 
 def recebe():
