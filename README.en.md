@@ -308,15 +308,10 @@ This project is my space for **hands-on learning, social impact and personal gro
     </td>
   </tr>
   <tr>
-    <td width="50%" valign="top" align="center">
-      <a href="https://github.com/prfs91/diabetes-decision-tree-study"><img src="assets/vitrine/diabetes.png" width="100%" alt="Bar chart with accuracy, precision, recall and F1 of four decision trees"></a><br>
+    <td colspan="2" valign="top" align="center">
+      <a href="https://github.com/prfs91/diabetes-decision-tree-study"><img src="assets/vitrine/diabetes.png" width="50%" alt="Bar chart with accuracy, precision, recall and F1 of four decision trees"></a><br>
       🩺 <a href="https://github.com/prfs91/diabetes-decision-tree-study"><strong>diabetes-decision-tree-study</strong></a> <!--estrelas:diabetes-decision-tree-study--><kbd>⭐ 0</kbd><!--/estrelas--><br>
       <sub>Depth-limited decision trees against fully grown ones, compared by AUC and <em>recall</em></sub>
-    </td>
-    <td width="50%" valign="top" align="center">
-      <a href="https://github.com/prfs91/TrackMaster-ESP32"><img src="assets/vitrine/robo-em-construcao.svg" width="100%" alt="Drawing of a line-following robot on its track"></a><br>
-      🏎️ <a href="https://github.com/prfs91/TrackMaster-ESP32"><strong>TrackMaster-ESP32</strong></a> <!--estrelas:TrackMaster-ESP32--><kbd>⭐ 0</kbd><!--/estrelas--><br>
-      <sub>ESP32 line-following robot, codename <em>Robozinho Mil Grau</em> (under construction, photo coming soon)</sub>
     </td>
   </tr>
 </table>
@@ -326,6 +321,7 @@ This project is my space for **hands-on learning, social impact and personal gro
 <br>
 
 - 👾 [**space-invaders-oop**](https://github.com/prfs91/space-invaders-oop): Space Invaders in Java/Swing to practice object-oriented programming (in development)
+- 🏎️ [**TrackMaster-ESP32**](https://github.com/prfs91/TrackMaster-ESP32): ESP32 line-following robot, codename *Robozinho Mil Grau* (just getting started)
 - 📡 [**transistor-de-fronteira-camtuc**](https://github.com/prfs91/transistor-de-fronteira-camtuc): a living diary of my degree at UFPA, with exercises in C and Python
 - 🤯 [**neuronio-sem-cache**](https://github.com/prfs91/neuronio-sem-cache): organized chaos from my Data Engineering and AI specialization
 

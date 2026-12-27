@@ -310,15 +310,10 @@ Esse projeto é meu espaço de **aprendizado prático, impacto social e superaç
     </td>
   </tr>
   <tr>
-    <td width="50%" valign="top" align="center">
-      <a href="https://github.com/prfs91/diabetes-decision-tree-study"><img src="assets/vitrine/diabetes.png" width="100%" alt="Gráfico de barras com acurácia, precisão, recall e F1 de quatro árvores de decisão"></a><br>
+    <td colspan="2" valign="top" align="center">
+      <a href="https://github.com/prfs91/diabetes-decision-tree-study"><img src="assets/vitrine/diabetes.png" width="50%" alt="Gráfico de barras com acurácia, precisão, recall e F1 de quatro árvores de decisão"></a><br>
       🩺 <a href="https://github.com/prfs91/diabetes-decision-tree-study"><strong>diabetes-decision-tree-study</strong></a> <!--estrelas:diabetes-decision-tree-study--><kbd>⭐ 0</kbd><!--/estrelas--><br>
       <sub>Árvores de decisão com profundidade controlada contra árvores de crescimento livre, comparadas por AUC e <em>recall</em></sub>
-    </td>
-    <td width="50%" valign="top" align="center">
-      <a href="https://github.com/prfs91/TrackMaster-ESP32"><img src="assets/vitrine/robo-em-construcao.svg" width="100%" alt="Desenho de um robô seguidor de linha na pista"></a><br>
-      🏎️ <a href="https://github.com/prfs91/TrackMaster-ESP32"><strong>TrackMaster-ESP32</strong></a> <!--estrelas:TrackMaster-ESP32--><kbd>⭐ 0</kbd><!--/estrelas--><br>
-      <sub>Robô seguidor de linha com ESP32, codinome <em>Robozinho Mil Grau</em> (em construção, foto em breve)</sub>
     </td>
   </tr>
 </table>
@@ -328,6 +323,7 @@ Esse projeto é meu espaço de **aprendizado prático, impacto social e superaç
 <br>
 
 - 👾 [**space-invaders-oop**](https://github.com/prfs91/space-invaders-oop): Space Invaders em Java/Swing para praticar orientação a objetos (em desenvolvimento)
+- 🏎️ [**TrackMaster-ESP32**](https://github.com/prfs91/TrackMaster-ESP32): robô seguidor de linha com ESP32, codinome *Robozinho Mil Grau* (começando)
 - 📡 [**transistor-de-fronteira-camtuc**](https://github.com/prfs91/transistor-de-fronteira-camtuc): meu diário vivo da graduação na UFPA, com exercícios em C e Python
 - 🤯 [**neuronio-sem-cache**](https://github.com/prfs91/neuronio-sem-cache): caos organizado da pós em Engenharia de Dados e IA
 
