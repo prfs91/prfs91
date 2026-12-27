@@ -280,20 +280,50 @@ Esse projeto é meu espaço de **aprendizado prático, impacto social e superaç
     <h4>🧪 Outros nós do meu grafo</h4>
 </div>
 
-| Projeto | O que tem de interessante |
-| :--- | :--- |
-| 🌳 [**mapa-da-arvore-dfs-bfs**](https://github.com/prfs91/mapa-da-arvore-dfs-bfs)<br><!--estrelas:mapa-da-arvore-dfs-bfs--><kbd>⭐ 2</kbd><!--/estrelas--> | Busca em profundidade e em largura lado a lado, desenhadas passo a passo. Documentação em três versões: inglês, português do Brasil e de Portugal |
-| 🌡️ [**aoc-empirical-benchmark**](https://github.com/prfs91/aoc-empirical-benchmark)<br><!--estrelas:aoc-empirical-benchmark--><kbd>⭐ 0</kbd><!--/estrelas--> | Quanto um processador entrega quando esquenta? Um *pipeline* em Python consolida **121 logs** de sensores e reduz **869 variáveis a 25** para comparar desempenho, energia e temperatura |
-| 🏭 [**mineracao-dados-pib-municipios**](https://github.com/prfs91/mineracao-dados-pib-municipios)<br><!--estrelas:mineracao-dados-pib-municipios--><kbd>⭐ 0</kbd><!--/estrelas--> | **850 mil registros** do IBGE (2002–2023) para responder: com quem Tucuruí se parece? Mais com cidades que também têm usina, em outros estados, do que com as vizinhas |
-| 🔒 [**rag-deadlock-dfs-detector**](https://github.com/prfs91/rag-deadlock-dfs-detector)<br><!--estrelas:rag-deadlock-dfs-detector--><kbd>⭐ 0</kbd><!--/estrelas--> | Detector de *deadlock* que acha o ciclo e desenha o grafo. Trabalho de seis pessoas, com issues, branches, revisão de *pull requests* e **7 de 7 casos aprovados** |
-| 🩺 [**diabetes-decision-tree-study**](https://github.com/prfs91/diabetes-decision-tree-study)<br><!--estrelas:diabetes-decision-tree-study--><kbd>⭐ 0</kbd><!--/estrelas--> | Árvores de decisão com profundidade controlada contra árvores de crescimento livre, comparadas por AUC e *recall* |
+<table>
+  <tr>
+    <td width="50%" valign="top" align="center">
+      <a href="https://github.com/prfs91/mapa-da-arvore-dfs-bfs"><img src="assets/vitrine/dfs-bfs.png" width="100%" alt="Duas árvores comparam a ordem de visita da busca em profundidade e da busca em largura"></a><br>
+      🌳 <a href="https://github.com/prfs91/mapa-da-arvore-dfs-bfs"><strong>mapa-da-arvore-dfs-bfs</strong></a> <!--estrelas:mapa-da-arvore-dfs-bfs--><kbd>⭐ 2</kbd><!--/estrelas--><br>
+      <sub>Busca em profundidade e em largura lado a lado, desenhadas passo a passo. Documentação em três versões: inglês, português do Brasil e de Portugal</sub>
+    </td>
+    <td width="50%" valign="top" align="center">
+      <a href="https://github.com/prfs91/aoc-empirical-benchmark"><img src="assets/vitrine/benchmark.png" width="100%" alt="Gráfico de barras compara a frequência de operação de três processadores de 15, 45 e 125 watts"></a><br>
+      🌡️ <a href="https://github.com/prfs91/aoc-empirical-benchmark"><strong>aoc-empirical-benchmark</strong></a> <!--estrelas:aoc-empirical-benchmark--><kbd>⭐ 0</kbd><!--/estrelas--><br>
+      <sub>Quanto um processador entrega quando esquenta? Um <em>pipeline</em> em Python consolida <strong>121 logs</strong> de sensores e reduz <strong>869 variáveis a 25</strong> para comparar desempenho, energia e temperatura</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top" align="center">
+      <a href="https://github.com/prfs91/mineracao-dados-pib-municipios"><img src="assets/vitrine/pib-municipios.png" width="100%" alt="Gráfico de dispersão agrupa os municípios brasileiros e destaca Tucuruí e outras cidades com usina"></a><br>
+      🏭 <a href="https://github.com/prfs91/mineracao-dados-pib-municipios"><strong>mineracao-dados-pib-municipios</strong></a> <!--estrelas:mineracao-dados-pib-municipios--><kbd>⭐ 0</kbd><!--/estrelas--><br>
+      <sub><strong>850 mil registros</strong> do IBGE (2002–2023) para responder: com quem Tucuruí se parece? Mais com cidades que também têm usina, em outros estados, do que com as vizinhas</sub>
+    </td>
+    <td width="50%" valign="top" align="center">
+      <a href="https://github.com/prfs91/rag-deadlock-dfs-detector"><img src="assets/vitrine/deadlock.png" width="100%" alt="Grafo de processos e recursos com o ciclo do deadlock destacado em vermelho"></a><br>
+      🔒 <a href="https://github.com/prfs91/rag-deadlock-dfs-detector"><strong>rag-deadlock-dfs-detector</strong></a> <!--estrelas:rag-deadlock-dfs-detector--><kbd>⭐ 0</kbd><!--/estrelas--><br>
+      <sub>Detector de <em>deadlock</em> que acha o ciclo e desenha o grafo. Trabalho de seis pessoas, com issues, branches, revisão de <em>pull requests</em> e <strong>7 de 7 casos aprovados</strong></sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top" align="center">
+      <a href="https://github.com/prfs91/diabetes-decision-tree-study"><img src="assets/vitrine/diabetes.png" width="100%" alt="Gráfico de barras com acurácia, precisão, recall e F1 de quatro árvores de decisão"></a><br>
+      🩺 <a href="https://github.com/prfs91/diabetes-decision-tree-study"><strong>diabetes-decision-tree-study</strong></a> <!--estrelas:diabetes-decision-tree-study--><kbd>⭐ 0</kbd><!--/estrelas--><br>
+      <sub>Árvores de decisão com profundidade controlada contra árvores de crescimento livre, comparadas por AUC e <em>recall</em></sub>
+    </td>
+    <td width="50%" valign="top" align="center">
+      <a href="https://github.com/prfs91/TrackMaster-ESP32"><img src="assets/vitrine/robo-em-construcao.svg" width="100%" alt="Desenho de um robô seguidor de linha na pista"></a><br>
+      🏎️ <a href="https://github.com/prfs91/TrackMaster-ESP32"><strong>TrackMaster-ESP32</strong></a> <!--estrelas:TrackMaster-ESP32--><kbd>⭐ 0</kbd><!--/estrelas--><br>
+      <sub>robô seguidor de linha com ESP32, codinome <em>Robozinho Mil Grau</em> (em construção, foto em breve)</sub>
+    </td>
+  </tr>
+</table>
 
 <details>
 <summary><strong>🔎 Em construção e outros cantinhos</strong></summary>
 <br>
 
 - 👾 [**space-invaders-oop**](https://github.com/prfs91/space-invaders-oop): Space Invaders em Java/Swing para praticar orientação a objetos (em desenvolvimento)
-- 🏎️ [**TrackMaster-ESP32**](https://github.com/prfs91/TrackMaster-ESP32): robô seguidor de linha com ESP32, codinome *Robozinho Mil Grau* (começando)
 - 📡 [**transistor-de-fronteira-camtuc**](https://github.com/prfs91/transistor-de-fronteira-camtuc): meu diário vivo da graduação na UFPA, com exercícios em C e Python
 - 🤯 [**neuronio-sem-cache**](https://github.com/prfs91/neuronio-sem-cache): caos organizado da pós em Engenharia de Dados e IA
 
