@@ -1,0 +1,70 @@
+# Mantém o README do perfil em dia, sem edição manual:
+#   - "Última modificação em": data e hora do último commit feito por uma pessoa
+#   - estrelas: total atual de cada projeto citado
+name: Atualiza data e estrelas do README
+
+on:
+  push:
+    branches: [main]
+  schedule:
+    - cron: "17 9 * * *" # todo dia às 06:17 no horário de Belém
+  workflow_dispatch: # permite rodar pelo botão "Run workflow"
+
+# Usa o token do próprio GitHub, que não expira nem precisa ser cadastrado
+permissions:
+  contents: write
+
+concurrency:
+  group: atualiza-readme
+  cancel-in-progress: true
+
+jobs:
+  atualiza:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Baixa o repositório com o histórico
+        uses: actions/checkout@v7
+        with:
+          ref: main
+          fetch-depth: 0
+
+      - name: Atualiza a data da última modificação
+        env:
+          TZ: America/Belem
+        run: |
+          # Ignora os commits do próprio robô
+          data=$(git log -1 --perl-regexp --author='^(?!github-actions\[bot\])' \
+            --date=format-local:'%d/%m/%Y às %H:%M' --format=%cd)
+
+          if [ -z "$data" ] || ! grep -q '^\*\*Última modificação em:\*\*' README.md; then
+            echo "::error::Não encontrei a data do commit ou a linha 'Última modificação em' no README."
+            exit 1
+          fi
+
+          sed -i "s|^\*\*Última modificação em:\*\*.*|**Última modificação em:** $data|" README.md
+          echo "Data: $data"
+
+      - name: Atualiza as estrelas dos projetos
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          for repo in $(grep -oP '<!--estrelas:\K[\w.-]+?(?=-->)' README.md | sort -u); do
+            if ! total=$(gh api "repos/$GITHUB_REPOSITORY_OWNER/$repo" --jq .stargazers_count); then
+              echo "::warning::Não consegui ler as estrelas de $repo. Mantive o número anterior."
+              continue
+            fi
+            sed -i -E "s|(<!--estrelas:$repo-->)<kbd>[^<]*</kbd>|\1<kbd>⭐ $total</kbd>|g" README.md
+            echo "$repo: $total"
+          done
+
+      - name: Salva se algo mudou
+        run: |
+          if git diff --quiet -- README.md; then
+            echo "README já estava em dia."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add README.md
+          git commit -m "docs(readme): atualiza data e estrelas automaticamente"
+          git push
