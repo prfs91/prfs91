@@ -335,119 +335,15 @@ Esse projeto é meu espaço de **aprendizado prático, impacto social e superaç
     <h3 id="quem-constroi-comigo">🤝 Quem constrói comigo</h3>
 </div>
 
-Se minha mente é um grafo, estas são as pessoas que viraram conexão. Cada nó tem link: pode clicar e conhecer os projetos e as pessoas. Depois do grafo, os projetos vêm em ordem de estrelas. 💙
-
-```mermaid
-%%{init: {"flowchart": {"nodeSpacing": 14, "rankSpacing": 90}}}%%
-flowchart LR
-    R(("🌈<br/>Roberta"))
-
-    R ==> V["🌱 VolunteerCodeCarajas"]
-    R ==> M["🌳 mapa-da-arvore"]
-    R ==> D["🔒 rag-deadlock"]
-    R ==> A["🌡️ aoc-benchmark"]
-
-    V --- mila(["Camylla"])
-    M --- gabriel(["Gabriel"])
-    M --- manu(["Manuela"])
-    M --- rafa(["Rafaela"])
-    D & A --- time
-    subgraph time [" "]
-        cinara(["Cinara"])
-        nicolas(["Nicolas"])
-        leandro(["Leandro"])
-        raony(["Raony"])
-        nauan(["Nauan"])
-    end
-
-    click R href "https://github.com/prfs91" "Perfil da Roberta" _blank
-    click V href "https://github.com/prfs91/VolunteerCodeCarajas" "Abrir projeto" _blank
-    click M href "https://github.com/prfs91/mapa-da-arvore-dfs-bfs" "Abrir projeto" _blank
-    click D href "https://github.com/prfs91/rag-deadlock-dfs-detector" "Abrir projeto" _blank
-    click A href "https://github.com/prfs91/aoc-empirical-benchmark" "Abrir projeto" _blank
-    click mila href "https://github.com/camylla-ops" "Perfil da Camylla" _blank
-    click gabriel href "https://github.com/Decaltlon" "Perfil do Gabriel" _blank
-    click manu href "https://github.com/baduizManu" "Perfil da Manuela" _blank
-    click rafa href "https://github.com/Rafaela-Portilho" "Perfil da Rafaela" _blank
-    click cinara href "https://github.com/ciinara" "Perfil da Cinara" _blank
-    click nicolas href "https://github.com/Nico885-svg" "Perfil do Nicolas" _blank
-    click leandro href "https://github.com/Vitorioln" "Perfil do Leandro" _blank
-    click raony href "https://github.com/rahoneeeh" "Perfil do Raony" _blank
-    click nauan href "https://github.com/Nauanx1" "Perfil do Nauan" _blank
-
-    classDef eu fill:#8A2BE2,stroke:#C9A7F5,color:#ffffff
-    classDef projeto fill:#2F5FB3,stroke:#9DBBF2,color:#ffffff
-    classDef gente fill:#00796B,stroke:#7FD1C7,color:#ffffff
-    class R eu
-    class V,M,D,A projeto
-    class mila,gabriel,manu,rafa,cinara,nicolas,leandro,raony,nauan gente
-    style time fill:none,stroke:#7FD1C7,stroke-dasharray:4 4
-```
+Se minha mente é um grafo, estas são as pessoas que viraram conexão. Clica na foto para conhecer cada uma. 💙
 
 <div align="center">
-
-<h4>🌱 <a href="https://github.com/prfs91/VolunteerCodeCarajas">VolunteerCodeCarajas</a> <!--estrelas:VolunteerCodeCarajas--><kbd>⭐ 14</kbd><!--/estrelas--></h4>
-
-<table>
-  <tr>
-    <td align="center" valign="top" width="160">
-      <a href="https://github.com/camylla-ops"><img src="https://avatars.githubusercontent.com/u/57633650?s=140" width="70" height="70" alt="Foto de Camylla no GitHub"><br><strong>Camylla (Mila)</strong></a><br>
-      <sub>guia de clonagem do projeto</sub>
-    </td>
-  </tr>
-</table>
-
-<h4>🌳 <a href="https://github.com/prfs91/mapa-da-arvore-dfs-bfs">mapa-da-arvore-dfs-bfs</a> <!--estrelas:mapa-da-arvore-dfs-bfs--><kbd>⭐ 2</kbd><!--/estrelas--></h4>
-
-<table>
-  <tr>
-    <td align="center" valign="top" width="160">
-      <a href="https://github.com/Decaltlon"><img src="https://avatars.githubusercontent.com/Decaltlon?s=140" width="70" height="70" alt="Foto de Gabriel no GitHub"><br><strong>Gabriel Batista</strong></a>
-    </td>
-    <td align="center" valign="top" width="160">
-      <a href="https://github.com/baduizManu"><img src="https://avatars.githubusercontent.com/baduizManu?s=140" width="70" height="70" alt="Foto de Manuela no GitHub"><br><strong>Manuela Ferreira</strong></a>
-    </td>
-    <td align="center" valign="top" width="160">
-      <a href="https://github.com/Rafaela-Portilho"><img src="https://avatars.githubusercontent.com/Rafaela-Portilho?s=140" width="70" height="70" alt="Foto de Rafaela no GitHub"><br><strong>Rafaela Pinto</strong></a>
-    </td>
-  </tr>
-</table>
-
-<h4>🔒 <a href="https://github.com/prfs91/rag-deadlock-dfs-detector">rag-deadlock-dfs-detector</a> <!--estrelas:rag-deadlock-dfs-detector--><kbd>⭐ 0</kbd><!--/estrelas--> e 🌡️ <a href="https://github.com/prfs91/aoc-empirical-benchmark">aoc-empirical-benchmark</a> <!--estrelas:aoc-empirical-benchmark--><kbd>⭐ 0</kbd><!--/estrelas--></h4>
-
-<p><sub>A mesma equipe nos dois. Embaixo de cada nome, a parte de cada um no detector de <em>deadlock</em>.</sub></p>
-
-<table>
-  <tr>
-    <td align="center" valign="top" width="150">
-      <a href="https://github.com/ciinara"><img src="https://avatars.githubusercontent.com/u/215228614?s=140" width="70" height="70" alt="Foto de Cinara no GitHub"><br><strong>Cinara Oliveira</strong></a><br>
-      <sub>leitura e validação da entrada</sub>
-    </td>
-    <td align="center" valign="top" width="150">
-      <a href="https://github.com/Nico885-svg"><img src="https://avatars.githubusercontent.com/u/292212508?s=140" width="70" height="70" alt="Foto de Nicolas no GitHub"><br><strong>Nicolas Martins</strong></a><br>
-      <sub>motor da busca em profundidade</sub>
-    </td>
-    <td align="center" valign="top" width="150">
-      <a href="https://github.com/Vitorioln"><img src="https://avatars.githubusercontent.com/u/262035625?s=140" width="70" height="70" alt="Foto de Leandro no GitHub"><br><strong>Leandro Vitório</strong></a><br>
-      <sub>isolamento dos ciclos</sub>
-    </td>
-    <td align="center" valign="top" width="150">
-      <a href="https://github.com/rahoneeeh"><img src="https://avatars.githubusercontent.com/u/294894058?s=140" width="70" height="70" alt="Foto de Raony no GitHub"><br><strong>Raony Capela</strong></a><br>
-      <sub>desenho do grafo sem colisões</sub>
-    </td>
-    <td align="center" valign="top" width="150">
-      <a href="https://github.com/Nauanx1"><img src="https://avatars.githubusercontent.com/u/278500513?s=140" width="70" height="70" alt="Foto de Nauan no GitHub"><br><strong>Nauan Christo</strong></a><br>
-      <sub>casos de teste e gabarito</sub>
-    </td>
-  </tr>
-</table>
-
-<h4>🩺 <a href="https://github.com/prfs91/diabetes-decision-tree-study">diabetes-decision-tree-study</a> <!--estrelas:diabetes-decision-tree-study--><kbd>⭐ 0</kbd><!--/estrelas--></h4>
-
-<p><strong>Fabricio Baia Vasconcelos</strong>, minha dupla no estudo</p>
-
-✨ **Tem um espaço aqui com o seu nome.** Escolhe uma [issue](https://github.com/prfs91/VolunteerCodeCarajas/issues) e vem comigo.
-
+<!--grafo:inicio-->
+<div><a href="https://github.com/prfs91"><img src="assets/grafo/topo.svg" align="top" width="100%" alt="Roberta"></a></div>
+<div><a href="https://github.com/prfs91/VolunteerCodeCarajas"><img src="assets/grafo/projeto-VolunteerCodeCarajas.svg" align="top" width="23.266%" alt="VolunteerCodeCarajas"></a><a href="https://github.com/prfs91/mapa-da-arvore-dfs-bfs"><img src="assets/grafo/projeto-mapa-da-arvore-dfs-bfs.svg" align="top" width="24.133%" alt="mapa-da-arvore-dfs-bfs"></a><a href="https://github.com/prfs91/rag-deadlock-dfs-detector"><img src="assets/grafo/projeto-rag-deadlock-dfs-detector.svg" align="top" width="26.733%" alt="rag-deadlock-dfs-detector"></a><a href="https://github.com/prfs91/aoc-empirical-benchmark"><img src="assets/grafo/projeto-aoc-empirical-benchmark.svg" align="top" width="25.866%" alt="aoc-empirical-benchmark"></a></div>
+<div><a href="https://github.com/camylla-ops"><img src="assets/grafo/pessoa-camylla-ops.svg" align="top" width="11.111%" alt="Camylla" title="Camylla: guia de clonagem do projeto"></a><a href="https://github.com/Decaltlon"><img src="assets/grafo/pessoa-Decaltlon.svg" align="top" width="11.111%" alt="Gabriel"></a><a href="https://github.com/baduizManu"><img src="assets/grafo/pessoa-baduizManu.svg" align="top" width="11.111%" alt="Manuela"></a><a href="https://github.com/Rafaela-Portilho"><img src="assets/grafo/pessoa-Rafaela-Portilho.svg" align="top" width="11.111%" alt="Rafaela"></a><a href="https://github.com/ciinara"><img src="assets/grafo/pessoa-ciinara.svg" align="top" width="11.111%" alt="Cinara" title="Cinara: leitura e validação da entrada"></a><a href="https://github.com/Nico885-svg"><img src="assets/grafo/pessoa-Nico885-svg.svg" align="top" width="11.111%" alt="Nicolas" title="Nicolas: motor da busca em profundidade"></a><a href="https://github.com/Vitorioln"><img src="assets/grafo/pessoa-Vitorioln.svg" align="top" width="11.111%" alt="Leandro" title="Leandro: isolamento dos ciclos"></a><a href="https://github.com/rahoneeeh"><img src="assets/grafo/pessoa-rahoneeeh.svg" align="top" width="11.111%" alt="Raony" title="Raony: desenho do grafo sem colisões"></a><a href="https://github.com/Nauanx1"><img src="assets/grafo/pessoa-Nauanx1.svg" align="top" width="11.111%" alt="Nauan" title="Nauan: casos de teste e gabarito"></a></div>
+<!--grafo:fim-->
+<p><sub>🩺 No <a href="https://github.com/prfs91/diabetes-decision-tree-study">diabetes-decision-tree-study</a>, minha dupla foi <strong>Fabricio Baia Vasconcelos</strong>.</sub></p>
 </div>
 
 ---
