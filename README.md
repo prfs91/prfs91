@@ -263,11 +263,11 @@ Esse projeto é meu espaço de **aprendizado prático, impacto social e superaç
 
 | Projeto | O que tem de interessante |
 | :--- | :--- |
-| 🌳 [**mapa-da-arvore-dfs-bfs**](https://github.com/prfs91/mapa-da-arvore-dfs-bfs)<br><img src="https://img.shields.io/github/stars/prfs91/mapa-da-arvore-dfs-bfs?style=flat&label=%E2%AD%90&color=6495ED" alt="Estrelas do projeto"> | Busca em profundidade e em largura lado a lado, desenhadas passo a passo. Documentação em três versões: inglês, português do Brasil e de Portugal |
-| 🌡️ [**aoc-empirical-benchmark**](https://github.com/prfs91/aoc-empirical-benchmark)<br><img src="https://img.shields.io/github/stars/prfs91/aoc-empirical-benchmark?style=flat&label=%E2%AD%90&color=6495ED" alt="Estrelas do projeto"> | Quanto um processador entrega quando esquenta? Um *pipeline* em Python consolida **121 logs** de sensores e reduz **869 variáveis a 25** para comparar desempenho, energia e temperatura |
-| 🏭 [**mineracao-dados-pib-municipios**](https://github.com/prfs91/mineracao-dados-pib-municipios)<br><img src="https://img.shields.io/github/stars/prfs91/mineracao-dados-pib-municipios?style=flat&label=%E2%AD%90&color=6495ED" alt="Estrelas do projeto"> | **850 mil registros** do IBGE (2002–2023) para responder: com quem Tucuruí se parece? Mais com cidades que também têm usina, em outros estados, do que com as vizinhas |
-| 🔒 [**rag-deadlock-dfs-detector**](https://github.com/prfs91/rag-deadlock-dfs-detector)<br><img src="https://img.shields.io/github/stars/prfs91/rag-deadlock-dfs-detector?style=flat&label=%E2%AD%90&color=6495ED" alt="Estrelas do projeto"> | Detector de *deadlock* que acha o ciclo e desenha o grafo. Trabalho de seis pessoas, com issues, branches, revisão de *pull requests* e **7 de 7 casos aprovados** |
-| 🩺 [**diabetes-decision-tree-study**](https://github.com/prfs91/diabetes-decision-tree-study)<br><img src="https://img.shields.io/github/stars/prfs91/diabetes-decision-tree-study?style=flat&label=%E2%AD%90&color=6495ED" alt="Estrelas do projeto"> | Árvores de decisão com profundidade controlada contra árvores de crescimento livre, comparadas por AUC e *recall* |
+| 🌳 [**mapa-da-arvore-dfs-bfs**](https://github.com/prfs91/mapa-da-arvore-dfs-bfs)<br><!--estrelas:mapa-da-arvore-dfs-bfs--><kbd>⭐ 2</kbd><!--/estrelas--> | Busca em profundidade e em largura lado a lado, desenhadas passo a passo. Documentação em três versões: inglês, português do Brasil e de Portugal |
+| 🌡️ [**aoc-empirical-benchmark**](https://github.com/prfs91/aoc-empirical-benchmark)<br><!--estrelas:aoc-empirical-benchmark--><kbd>⭐ 0</kbd><!--/estrelas--> | Quanto um processador entrega quando esquenta? Um *pipeline* em Python consolida **121 logs** de sensores e reduz **869 variáveis a 25** para comparar desempenho, energia e temperatura |
+| 🏭 [**mineracao-dados-pib-municipios**](https://github.com/prfs91/mineracao-dados-pib-municipios)<br><!--estrelas:mineracao-dados-pib-municipios--><kbd>⭐ 0</kbd><!--/estrelas--> | **850 mil registros** do IBGE (2002–2023) para responder: com quem Tucuruí se parece? Mais com cidades que também têm usina, em outros estados, do que com as vizinhas |
+| 🔒 [**rag-deadlock-dfs-detector**](https://github.com/prfs91/rag-deadlock-dfs-detector)<br><!--estrelas:rag-deadlock-dfs-detector--><kbd>⭐ 0</kbd><!--/estrelas--> | Detector de *deadlock* que acha o ciclo e desenha o grafo. Trabalho de seis pessoas, com issues, branches, revisão de *pull requests* e **7 de 7 casos aprovados** |
+| 🩺 [**diabetes-decision-tree-study**](https://github.com/prfs91/diabetes-decision-tree-study)<br><!--estrelas:diabetes-decision-tree-study--><kbd>⭐ 0</kbd><!--/estrelas--> | Árvores de decisão com profundidade controlada contra árvores de crescimento livre, comparadas por AUC e *recall* |
 
 <details>
 <summary><strong>🔎 Em construção e outros cantinhos</strong></summary>
@@ -286,7 +286,7 @@ Esse projeto é meu espaço de **aprendizado prático, impacto social e superaç
     <h3 id="quem-constroi-comigo">🤝 Quem constrói comigo</h3>
 </div>
 
-Se minha mente é um grafo, estas são as pessoas que viraram conexão. Os nós têm link: pode clicar e conhecer cada projeto e cada pessoa. Depois do grafo, os projetos vêm em ordem de estrelas. 💙
+Se minha mente é um grafo, estas são as pessoas que viraram conexão. Cada nó tem link: pode clicar e conhecer os projetos e as pessoas. Depois do grafo, os projetos vêm em ordem de estrelas. 💙
 
 ```mermaid
 %%{init: {"flowchart": {"nodeSpacing": 14, "rankSpacing": 90}}}%%
@@ -297,8 +297,6 @@ flowchart LR
     R ==> M["🌳 mapa-da-arvore"]
     R ==> D["🔒 rag-deadlock"]
     R ==> A["🌡️ aoc-benchmark"]
-    R ==> T["🩺 diabetes-tree"]
-    R ==> P["💻 este README"]
 
     V --- mila(["Camylla"])
     M --- gabriel(["Gabriel"])
@@ -312,16 +310,12 @@ flowchart LR
         raony(["Raony"])
         nauan(["Nauan"])
     end
-    T --- fab(["Fabricio"])
-    P --- pablo(["Pablo"])
 
     click R href "https://github.com/prfs91" "Perfil da Roberta" _blank
     click V href "https://github.com/prfs91/VolunteerCodeCarajas" "Abrir projeto" _blank
     click M href "https://github.com/prfs91/mapa-da-arvore-dfs-bfs" "Abrir projeto" _blank
     click D href "https://github.com/prfs91/rag-deadlock-dfs-detector" "Abrir projeto" _blank
     click A href "https://github.com/prfs91/aoc-empirical-benchmark" "Abrir projeto" _blank
-    click T href "https://github.com/prfs91/diabetes-decision-tree-study" "Abrir projeto" _blank
-    click P href "https://github.com/prfs91/prfs91" "Abrir projeto" _blank
     click mila href "https://github.com/camylla-ops" "Perfil da Camylla" _blank
     click gabriel href "https://github.com/Decaltlon" "Perfil do Gabriel" _blank
     click manu href "https://github.com/baduizManu" "Perfil da Manuela" _blank
@@ -331,20 +325,19 @@ flowchart LR
     click leandro href "https://github.com/Vitorioln" "Perfil do Leandro" _blank
     click raony href "https://github.com/rahoneeeh" "Perfil do Raony" _blank
     click nauan href "https://github.com/Nauanx1" "Perfil do Nauan" _blank
-    click pablo href "https://github.com/Pablo-Severino" "Perfil do Pablo" _blank
 
     classDef eu fill:#8A2BE2,stroke:#C9A7F5,color:#ffffff
     classDef projeto fill:#2F5FB3,stroke:#9DBBF2,color:#ffffff
     classDef gente fill:#00796B,stroke:#7FD1C7,color:#ffffff
     class R eu
-    class V,M,D,A,T,P projeto
-    class mila,gabriel,manu,rafa,cinara,nicolas,leandro,raony,nauan,fab,pablo gente
+    class V,M,D,A projeto
+    class mila,gabriel,manu,rafa,cinara,nicolas,leandro,raony,nauan gente
     style time fill:none,stroke:#7FD1C7,stroke-dasharray:4 4
 ```
 
 <div align="center">
 
-<h4>🌱 <a href="https://github.com/prfs91/VolunteerCodeCarajas">VolunteerCodeCarajas</a> <img src="https://img.shields.io/github/stars/prfs91/VolunteerCodeCarajas?style=flat&label=%E2%AD%90&color=6495ED" alt="Estrelas do VolunteerCodeCarajas"></h4>
+<h4>🌱 <a href="https://github.com/prfs91/VolunteerCodeCarajas">VolunteerCodeCarajas</a> <!--estrelas:VolunteerCodeCarajas--><kbd>⭐ 14</kbd><!--/estrelas--></h4>
 
 <table>
   <tr>
@@ -355,7 +348,7 @@ flowchart LR
   </tr>
 </table>
 
-<h4>🌳 <a href="https://github.com/prfs91/mapa-da-arvore-dfs-bfs">mapa-da-arvore-dfs-bfs</a> <img src="https://img.shields.io/github/stars/prfs91/mapa-da-arvore-dfs-bfs?style=flat&label=%E2%AD%90&color=6495ED" alt="Estrelas do mapa-da-arvore-dfs-bfs"></h4>
+<h4>🌳 <a href="https://github.com/prfs91/mapa-da-arvore-dfs-bfs">mapa-da-arvore-dfs-bfs</a> <!--estrelas:mapa-da-arvore-dfs-bfs--><kbd>⭐ 2</kbd><!--/estrelas--></h4>
 
 <table>
   <tr>
@@ -371,7 +364,7 @@ flowchart LR
   </tr>
 </table>
 
-<h4>🔒 <a href="https://github.com/prfs91/rag-deadlock-dfs-detector">rag-deadlock-dfs-detector</a> <img src="https://img.shields.io/github/stars/prfs91/rag-deadlock-dfs-detector?style=flat&label=%E2%AD%90&color=6495ED" alt="Estrelas do rag-deadlock-dfs-detector"> e 🌡️ <a href="https://github.com/prfs91/aoc-empirical-benchmark">aoc-empirical-benchmark</a> <img src="https://img.shields.io/github/stars/prfs91/aoc-empirical-benchmark?style=flat&label=%E2%AD%90&color=6495ED" alt="Estrelas do aoc-empirical-benchmark"></h4>
+<h4>🔒 <a href="https://github.com/prfs91/rag-deadlock-dfs-detector">rag-deadlock-dfs-detector</a> <!--estrelas:rag-deadlock-dfs-detector--><kbd>⭐ 0</kbd><!--/estrelas--> e 🌡️ <a href="https://github.com/prfs91/aoc-empirical-benchmark">aoc-empirical-benchmark</a> <!--estrelas:aoc-empirical-benchmark--><kbd>⭐ 0</kbd><!--/estrelas--></h4>
 
 <p><sub>A mesma equipe nos dois. Embaixo de cada nome, a parte de cada um no detector de <em>deadlock</em>.</sub></p>
 
@@ -400,20 +393,9 @@ flowchart LR
   </tr>
 </table>
 
-<h4>🩺 <a href="https://github.com/prfs91/diabetes-decision-tree-study">diabetes-decision-tree-study</a> <img src="https://img.shields.io/github/stars/prfs91/diabetes-decision-tree-study?style=flat&label=%E2%AD%90&color=6495ED" alt="Estrelas do diabetes-decision-tree-study"></h4>
+<h4>🩺 <a href="https://github.com/prfs91/diabetes-decision-tree-study">diabetes-decision-tree-study</a> <!--estrelas:diabetes-decision-tree-study--><kbd>⭐ 0</kbd><!--/estrelas--></h4>
 
 <p><strong>Fabricio Baia Vasconcelos</strong>, minha dupla no estudo</p>
-
-<h4>💻 <a href="https://github.com/prfs91/prfs91">Este README</a> <img src="https://img.shields.io/github/stars/prfs91/prfs91?style=flat&label=%E2%AD%90&color=6495ED" alt="Estrelas deste perfil"></h4>
-
-<table>
-  <tr>
-    <td align="center" valign="top" width="160">
-      <a href="https://github.com/Pablo-Severino"><img src="https://avatars.githubusercontent.com/u/77620695?s=140" width="70" height="70" alt="Foto de Pablo no GitHub"><br><strong>Pablo Severino</strong></a><br>
-      <sub>sugeriu o conserto das estatísticas em 2023</sub>
-    </td>
-  </tr>
-</table>
 
 ✨ **Tem um espaço aqui com o seu nome.** Escolhe uma [issue](https://github.com/prfs91/VolunteerCodeCarajas/issues) e vem comigo.
 
@@ -426,21 +408,10 @@ flowchart LR
 </div>
 
 <div align="center">
-  <a href="https://github.com/prfs91">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=prfs91&theme=github_dark">
-      <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=prfs91&theme=github" alt="Gráfico de contribuições de Roberta no GitHub no último ano">
-    </picture>
-    <br>
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=prfs91&theme=github_dark">
-      <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=prfs91&theme=github" alt="Estatísticas do GitHub">
-    </picture>
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=prfs91&theme=github_dark">
-      <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=prfs91&theme=github" alt="Linguagens mais usadas por repositório">
-    </picture>
-  </a>
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=prfs91&theme=github_dark" alt="Gráfico de contribuições de Roberta no GitHub no último ano">
+  <br>
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=prfs91&theme=github_dark" alt="Estatísticas do GitHub">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=prfs91&theme=github_dark" alt="Linguagens mais usadas por repositório">
 </div>
 
 ---
