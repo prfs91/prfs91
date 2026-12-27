@@ -172,7 +172,7 @@ def data():
         capture_output=True, text=True, check=True).stdout.strip()
     d = datetime.strptime(iso, "%Y-%m-%d %H:%M")
     linhas = {
-        "pt": (r"^\*\*Última modificação em:\*\*.*$", f"**Última modificação em:** {d:%d/%m/%Y} às {d:%H:%M}"),
+        "pt": (r"^\*\*Última modificação em:\*\*.*$", f"**Última modificação em:** {d:%d/%m/%Y} às {d:%H:%M} (Belém, UTC-3)"),
         "en": (r"^\*\*Last updated:\*\*.*$", f"**Last updated:** {d:%Y-%m-%d} at {d:%H:%M} (Belém, UTC-3)"),
     }
     for idioma in READMES:

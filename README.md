@@ -36,7 +36,7 @@
 | 🎓&nbsp;**Formação** | Licenciatura em **Matemática** (UFMS, 2022) e pós-graduação em **Engenharia de Dados e IA** (Anhanguera, 2026) |
 | 📊&nbsp;**Já&nbsp;fiz** | Pipeline com **850 mil registros** do IBGE, telemetria de hardware com **121 logs** e um detector de *deadlock* em equipe |
 | 🗓️&nbsp;**Posso** | **Remoto**, ou híbrido se for em **Tucuruí**. No remoto por entregas, rendo mais **à noite**. De manhã, funciono melhor **a partir das 10h**, e começo mais cedo quando precisa. À tarde, tenho aula presencial na UFPA |
-| 📍&nbsp;**Onde** | Tucuruí, Pará · PcD · português nativo e inglês intermediário |
+| 📍&nbsp;**Onde** | Tucuruí, Pará (UTC-3) · PcD · português nativo e inglês intermediário |
 
 <a href="https://www.linkedin.com/in/robertaferreira91/"><img src="assets/selos/linkedin.svg" alt="LinkedIn de Roberta Ferreira"></a>
 <a href="mailto:robertaferreira.ec@gmail.com"><img src="assets/selos/email.svg" alt="Enviar e-mail para Roberta"></a>
@@ -124,7 +124,7 @@ Mais do que saber Python, SQL, Airflow, Spark, Databricks, Power BI, dbt, Docker
   - 🎓 Graduação em **Engenharia da Computação**, UFPA, campus Tucuruí (cursando, previsão de conclusão: 2030)
   - 🎓 Pós-graduação em **Engenharia de Dados e Inteligência Artificial**, Anhanguera (concluída em: janeiro de 2026)
   - 🎓 Técnico em **Administração**, Escola Técnica FAT (concluído em: 2025)
-  - 🎓 **Licenciatura em Matemática**, UFMS (concluído em: 2022)
+  - 🎓 **Licenciatura em Matemática**, UFMS (concluída em: 2022)
 - 👩‍🔧 Foco em **desenvolvimento de sistemas, organização de dados e acessibilidade**
 - 🧠 Interesses: Python, PostgreSQL, Django, BI, DataOps, robótica e Tech for Good
 
@@ -137,7 +137,7 @@ Mais do que saber Python, SQL, Airflow, Spark, Databricks, Power BI, dbt, Docker
 | 🗄️ **Banco de Dados Relacional e Big Data** | Modelagem e grandes volumes de dados |
 | 🐍 **Processamento de Dados** | Python e Apache Spark, *pipelines* e ETL |
 | ☁️ **Arquitetura de Dados em Cloud** | AWS, Azure e GCP |
-| 🔁 **MLOps** | Modelos preditivos do treino ao uso, com MLflow |
+| 🔁 **MLOps** | Modelos preditivos, do treinamento à produção, com MLflow |
 | 🛡️ **Governança de Dados** | Segurança, *compliance* e dados sensíveis |
 | 🧠 **Engenharia de LLMs** | Grandes modelos de linguagem |
 
@@ -166,7 +166,7 @@ Na prática: **Databricks, Airflow, dbt Core, Power BI e MLflow**. Anhanguera, d
 | :--- | :--- | :--- |
 | 📐 2019 | **UFMS** | Monitora de Matemática |
 | 🎲 2017 – 2018 | **PET Matemática · UFMS** | Bolsista: jogos educativos e robótica para ensinar matemática |
-| 🏆 2012 – 2013 | **UFMS** | Bolsista de extensão: sites das disciplinas de Banco de Dados e Gestão de Projetos, programas em Java e um trabalho sobre ferramentas CASE que levou o **1º lugar em Ciências Exatas e da Terra na I FECITEL** |
+| 🏆 2012 – 2013 | **UFMS** | Bolsista de extensão: sites das disciplinas de Banco de Dados e Gestão de Projetos, programas em Java e um resumo expandido sobre ferramentas CASE, com apresentação de banner, que levou o **1º lugar em Ciências Exatas e da Terra na I FECITEL** |
 | 🖥️ 2009 – 2011 | **Cyber Night e Pipeline Eventos** | Atendente e técnica em informática |
 
 </details>
@@ -299,14 +299,14 @@ Esse projeto é meu espaço de **aprendizado prático, impacto social e superaç
   </tr>
   <tr>
     <td width="50%" valign="top" align="center">
-      <a href="https://github.com/prfs91/mineracao-dados-pib-municipios"><img src="assets/vitrine/pib-municipios.png" width="100%" alt="Gráfico de dispersão agrupa os municípios brasileiros e destaca Tucuruí e outras cidades com usina"></a><br>
+      <a href="https://github.com/prfs91/mineracao-dados-pib-municipios"><img src="assets/vitrine/pib-municipios.png" width="100%" alt="Gráfico de dispersão agrupa os municípios brasileiros e destaca Tucuruí e outras cidades com usina hidrelétrica"></a><br>
       🏭 <a href="https://github.com/prfs91/mineracao-dados-pib-municipios"><strong>mineracao-dados-pib-municipios</strong></a> <!--estrelas:mineracao-dados-pib-municipios--><kbd>⭐ 0</kbd><!--/estrelas--><br>
-      <sub><strong>850 mil registros</strong> do IBGE (2002–2023) para responder: com quem Tucuruí se parece? Mais com cidades que também têm usina, em outros estados, do que com as vizinhas</sub>
+      <sub><strong>850 mil registros</strong> do IBGE (2002–2023) para responder: com quem Tucuruí se parece? Mais com cidades que também têm usina hidrelétrica, em outros estados, do que com as vizinhas</sub>
     </td>
     <td width="50%" valign="top" align="center">
       <a href="https://github.com/prfs91/rag-deadlock-dfs-detector"><img src="assets/vitrine/deadlock.png" width="100%" alt="Grafo de processos e recursos com o ciclo do deadlock destacado em vermelho"></a><br>
       🔒 <a href="https://github.com/prfs91/rag-deadlock-dfs-detector"><strong>rag-deadlock-dfs-detector</strong></a> <!--estrelas:rag-deadlock-dfs-detector--><kbd>⭐ 0</kbd><!--/estrelas--><br>
-      <sub>Detector de <em>deadlock</em> que acha o ciclo e desenha o grafo. Trabalho de seis pessoas, com issues, branches, revisão de <em>pull requests</em> e <strong>7 de 7 casos aprovados</strong></sub>
+      <sub>Detector de <em>deadlock</em> que acha o ciclo e desenha o grafo. Trabalho de seis pessoas, com issues, branches, revisão de <em>pull requests</em> e <strong>7 de 7 casos de teste aprovados</strong></sub>
     </td>
   </tr>
   <tr>
@@ -318,7 +318,7 @@ Esse projeto é meu espaço de **aprendizado prático, impacto social e superaç
     <td width="50%" valign="top" align="center">
       <a href="https://github.com/prfs91/TrackMaster-ESP32"><img src="assets/vitrine/robo-em-construcao.svg" width="100%" alt="Desenho de um robô seguidor de linha na pista"></a><br>
       🏎️ <a href="https://github.com/prfs91/TrackMaster-ESP32"><strong>TrackMaster-ESP32</strong></a> <!--estrelas:TrackMaster-ESP32--><kbd>⭐ 0</kbd><!--/estrelas--><br>
-      <sub>robô seguidor de linha com ESP32, codinome <em>Robozinho Mil Grau</em> (em construção, foto em breve)</sub>
+      <sub>Robô seguidor de linha com ESP32, codinome <em>Robozinho Mil Grau</em> (em construção, foto em breve)</sub>
     </td>
   </tr>
 </table>
@@ -455,6 +455,6 @@ Este README nasceu das minhas ideias e de boas ideias da minha rede, adaptadas a
 
 ---
 
-**Última modificação em:** 27/12/2026 às 15:13
+**Última modificação em:** 27/12/2026 às 15:13 (Belém, UTC-3)
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:6495ED,50:8A2BE2,100:009688&height=90&section=footer" width="100%" alt="" />
