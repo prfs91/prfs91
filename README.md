@@ -1,4 +1,4 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:6495ED,50:8A2BE2,100:009688&height=110&section=header" width="100%" alt="" />
+<img src="assets/banner.svg" width="100%" alt="Roberta Ferreira, @prfs91: Engenharia de Dados, robótica e impacto social. Um grafo liga matemática, dados, IA, inclusão, sensores e robótica.">
 
 <div align="center">
   <h2> 🌈 Bem-vindo(a) ao caos com lógica! 💻 </h2>
