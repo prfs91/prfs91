@@ -61,6 +61,7 @@
     <a href="#livro-de-visitas"><kbd>🌱 Livro de visitas</kbd></a>
     <a href="#observacoes-finais"><kbd>📌 Observações finais</kbd></a>
     <a href="#vamos-conversar"><kbd>☕ Vamos conversar?</kbd></a>
+    <a href="#inspiracoes"><kbd>✨ Inspirações</kbd></a>
 </p>
 
 ---
@@ -425,6 +426,29 @@ Escolhe em qual nó da minha mente você se conecta, deixa um oi e entra para o 
 
 <div align="center">
   📍 Tucuruí, Pará
+</div>
+
+---
+
+<div align="center">
+    <h3 id="inspiracoes">✨ Inspirações</h3>
+</div>
+
+<div align="center">
+
+Este README nasceu das minhas ideias e de boas ideias da minha rede, adaptadas ao meu jeito. Obrigada a cada uma destas pessoas. 💜
+
+<!--inspiracoes:inicio-->
+<a href="https://github.com/Nai64"><img src="assets/inspiracoes/Nai64-pt.svg" width="32%" alt="@Nai64: desenhos próprios → meu banner"></a>
+<a href="https://github.com/OfficialCodeVoyage"><img src="assets/inspiracoes/OfficialCodeVoyage-pt.svg" width="32%" alt="@OfficialCodeVoyage: cobrinha → meu robô"></a>
+<a href="https://github.com/davinyleticia"><img src="assets/inspiracoes/davinyleticia-pt.svg" width="32%" alt="@davinyleticia: cobrinha e dois idiomas"></a>
+<a href="https://github.com/Carol42"><img src="assets/inspiracoes/Carol42-pt.svg" width="32%" alt="@Carol42: livro de visitas"></a>
+<a href="https://github.com/valmir1227"><img src="assets/inspiracoes/valmir1227-pt.svg" width="32%" alt="@valmir1227: telas dos projetos → vitrine"></a>
+<a href="https://github.com/idimetrix"><img src="assets/inspiracoes/idimetrix-pt.svg" width="32%" alt="@idimetrix: imagens reais → vitrine"></a>
+<a href="https://github.com/IagoAntunes"><img src="assets/inspiracoes/IagoAntunes-pt.svg" width="32%" alt="@IagoAntunes: versão em inglês"></a>
+<a href="https://github.com/r9drig-tech"><img src="assets/inspiracoes/r9drig-tech-pt.svg" width="32%" alt="@r9drig-tech: módulos da pós"></a>
+<!--inspiracoes:fim-->
+
 </div>
 
 ---
