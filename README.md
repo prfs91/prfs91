@@ -259,7 +259,7 @@ Na prática: **Databricks, Airflow, dbt Core, Power BI e MLflow**. Anhanguera, d
     <h3 id="projetos-com-proposito">🚀 Projetos com Propósito</h3>
 </div>
 
-Desenvolvo, de forma voluntária, o [**VolunteerCodeCarajas**](https://github.com/prfs91/VolunteerCodeCarajas), um sistema de gestão e inclusão digital criado para apoiar a **Associação Carajás de Pessoas com Deficiência**, em Tucuruí-PA.  
+Desenvolvo, de forma voluntária, o [**VolunteerCodeCarajas**](https://github.com/prfs91/VolunteerCodeCarajas) <!--estrelas:VolunteerCodeCarajas--><kbd>⭐ 14</kbd><!--/estrelas-->, um sistema de gestão e inclusão digital criado para apoiar a **Associação Carajás de Pessoas com Deficiência**, em Tucuruí-PA.  
 > _“A tecnologia não tem fronteiras, assim como a inclusão e o conhecimento.”_  
 
 O sistema é construído **do zero**, com foco em:
@@ -272,7 +272,7 @@ O sistema é construído **do zero**, com foco em:
 
 Esse projeto é meu espaço de **aprendizado prático, impacto social e superação pessoal**.
 
-🌱 **Retomado em dezembro de 2026.** O cadastro de associados foi o primeiro módulo, e o que vem depois está todo planejado nas [issues](https://github.com/prfs91/VolunteerCodeCarajas/issues). Quer ajudar? Me chama no [LinkedIn](https://www.linkedin.com/in/robertaferreira91/) ou por [e-mail](mailto:robertaferreira.ec@gmail.com).
+🌱 **Voltei a programar nele em dezembro de 2026.** O cadastro de associados foi o primeiro módulo, e o que vem depois está todo planejado nas [issues](https://github.com/prfs91/VolunteerCodeCarajas/issues). Por enquanto sigo sozinha no código: a entrada de novos colaboradores está pausada.
 
 <br>
 
