@@ -30,7 +30,8 @@
 | ⚡ | Se você só tem 30 segundos |
 | :---: | :--- |
 | 🎯&nbsp;**Busco** | Estágio em **Engenharia de Dados**, de preferência onde dados encontram hardware: IoT, sensores e automação |
-| 🤖&nbsp;**Agora** | Bolsista no **Espaço Droid (UFPA)**, laboratório de robótica de baixo custo, com Arduino e ESP32 |
+| 🤖&nbsp;**Agora** | Curso **Engenharia da Computação** na **UFPA, campus Tucuruí**, e sou bolsista no **Espaço Droid**, laboratório de robótica de baixo custo, com Arduino e ESP32 |
+| 🎓&nbsp;**Formação** | Licenciatura em **Matemática** (UFMS, 2022) e pós-graduação em **Engenharia de Dados e IA** (Anhanguera, 2026) |
 | 📊&nbsp;**Já&nbsp;fiz** | Pipeline com **850 mil registros** do IBGE, telemetria de hardware com **121 logs** e um detector de *deadlock* em equipe |
 | 🗓️&nbsp;**Posso** | **Remoto**, ou híbrido se for em **Tucuruí**. No remoto por entregas, rendo mais **à noite**. De manhã, funciono melhor **a partir das 10h**, e começo mais cedo quando precisa. À tarde, tenho aula presencial na UFPA |
 | 📍&nbsp;**Onde** | Tucuruí, Pará · PcD · português nativo e inglês intermediário |
@@ -73,7 +74,7 @@
 
 ✨ Oi, eu sou a **Pamella Roberta Ferreira da Silva** — mas pode me chamar de **Roberta**.
 
-Sou uma engenheira de dados & IA em formação, com alma de matemática e coração voltado para impacto social.
+Sou formada em Matemática, pós-graduada em Engenharia de Dados e IA e estudante de Engenharia da Computação, com alma de matemática e coração voltado para impacto social.
 Mas eu sou mais que meus certificados.
 
 🌈 **Sou autista, tenho TDAH**, e isso molda minha forma de pensar, criar e me conectar com o mundo.
@@ -116,12 +117,29 @@ Mais do que saber Python, SQL, Airflow, Spark, Databricks, Power BI, dbt, Docker
 
 - 🔭 Em busca de **estágio** em **Engenharia de Dados**, de preferência em projetos que unam **dados e hardware** (IoT, sensores e automação). Dados abertos e impacto social também me ganham fácil
 - 📚 Formações:
-  - 🎓 Graduação em **Engenharia da Computação**, UFPA (previsão de conclusão: 2030)
-  - 🎓 Pós-graduação em **Engenharia de Dados e Inteligência Artificial**, Anhanguera (concluído em: 2026)
+  - 🎓 Graduação em **Engenharia da Computação**, UFPA, campus Tucuruí (cursando, previsão de conclusão: 2030)
+  - 🎓 Pós-graduação em **Engenharia de Dados e Inteligência Artificial**, Anhanguera (concluída em: janeiro de 2026)
   - 🎓 Técnico em **Administração**, Escola Técnica FAT (concluído em: 2025)
   - 🎓 **Licenciatura em Matemática**, UFMS (concluído em: 2022)
 - 👩‍🔧 Foco em **desenvolvimento de sistemas, organização de dados e acessibilidade**
 - 🧠 Interesses: Python, PostgreSQL, Django, BI, DataOps, robótica e Tech for Good
+
+<details>
+<summary><strong>📖 O que estudei na pós em Engenharia de Dados e IA (concluída em janeiro de 2026)</strong></summary>
+<br>
+
+| Módulo | O que vi |
+| :--- | :--- |
+| 🗄️ **Banco de Dados Relacional e Big Data** | Modelagem e grandes volumes de dados |
+| 🐍 **Processamento de Dados** | Python e Apache Spark, *pipelines* e ETL |
+| ☁️ **Arquitetura de Dados em Cloud** | AWS, Azure e GCP |
+| 🔁 **MLOps** | Modelos preditivos do treino ao uso, com MLflow |
+| 🛡️ **Governança de Dados** | Segurança, *compliance* e dados sensíveis |
+| 🧠 **Engenharia de LLMs** | Grandes modelos de linguagem |
+
+Na prática: **Databricks, Airflow, dbt Core, Power BI e MLflow**. Anhanguera, de janeiro de 2025 a janeiro de 2026.
+
+</details>
 
 ---
 
