@@ -1,5 +1,7 @@
 <img src="assets/banner.svg" width="100%" alt="Roberta Ferreira, @prfs91: Engenharia de Dados, robótica e impacto social. Um grafo liga matemática, dados, IA, inclusão, sensores e robótica.">
 
+<p align="center"><kbd>🇧🇷 Português</kbd> <a href="README.en.md"><kbd>🇺🇸 English</kbd></a></p>
+
 <div align="center">
   <h2> 🌈 Bem-vindo(a) ao caos com lógica! 💻 </h2>
 </div>
