@@ -58,6 +58,7 @@
     <a href="#projetos-com-proposito"><kbd>🚀 Projetos com Propósito</kbd></a>
     <a href="#quem-constroi-comigo"><kbd>🤝 Quem constrói comigo</kbd></a>
     <a href="#estatisticas-e-linguagens"><kbd>📊 Estatísticas</kbd></a>
+    <a href="#livro-de-visitas"><kbd>🌱 Livro de visitas</kbd></a>
     <a href="#observacoes-finais"><kbd>📌 Observações finais</kbd></a>
     <a href="#vamos-conversar"><kbd>☕ Vamos conversar?</kbd></a>
 </p>
@@ -360,6 +361,29 @@ Se minha mente é um grafo, estas são as pessoas que viraram conexão. Clica na
   <br><br>
   <img src="https://raw.githubusercontent.com/prfs91/prfs91/output/robo.svg" width="100%" alt="Um robô seguidor de linha percorre as minhas contribuições do último ano e carrega a bateria com cada uma">
   <p><sub>🤖 Aqui não tem cobrinha: a pista é desenhada pelos meus commits, e o robô segue a linha.</sub></p>
+</div>
+
+---
+
+<div align="center">
+    <h3 id="livro-de-visitas">🌱 Livro de visitas</h3>
+</div>
+
+<div align="center">
+
+Eu gosto de saber quem passa por aqui e o que trouxe cada pessoa: um post, um commit, uma indicação ou pura curiosidade.<br>
+Escolhe em qual nó da minha mente você se conecta, deixa um oi e entra para o grafo.
+
+<!--visitas:inicio-->
+<div><a href="https://github.com/prfs91/prfs91/issues/new?template=livro-de-visitas.yml"><img src="assets/visitas/vaga-0-0.svg" align="top" width="16.666%" alt="Deixar um oi / Say hi"></a><a href="https://github.com/prfs91/prfs91/issues/new?template=livro-de-visitas.yml"><img src="assets/visitas/vaga-0-1.svg" align="top" width="16.666%" alt="Deixar um oi / Say hi"></a><a href="https://github.com/prfs91/prfs91/issues/new?template=livro-de-visitas.yml"><img src="assets/visitas/vaga-0-2.svg" align="top" width="16.666%" alt="Deixar um oi / Say hi"></a><a href="https://github.com/prfs91/prfs91/issues/new?template=livro-de-visitas.yml"><img src="assets/visitas/vaga-0-3.svg" align="top" width="16.666%" alt="Deixar um oi / Say hi"></a><a href="https://github.com/prfs91/prfs91/issues/new?template=livro-de-visitas.yml"><img src="assets/visitas/vaga-0-4.svg" align="top" width="16.666%" alt="Deixar um oi / Say hi"></a><a href="https://github.com/prfs91/prfs91/issues/new?template=livro-de-visitas.yml"><img src="assets/visitas/vaga-0-5.svg" align="top" width="16.666%" alt="Deixar um oi / Say hi"></a></div>
+<!--visitas:fim-->
+
+<br>
+
+<a href="https://github.com/prfs91/prfs91/issues/new?template=livro-de-visitas.yml"><img src="assets/botoes/oi.svg" height="38" alt="Deixar um oi"></a>
+
+<sub>O recado fica público no GitHub. Se for sobre vaga, me chama por <a href="mailto:robertaferreira.ec@gmail.com">e-mail</a>.</sub>
+
 </div>
 
 ---
