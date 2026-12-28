@@ -10,6 +10,7 @@ Cada parte só é desenhada se o trecho dela existir no README.
 Para incluir um colaborador ou uma inspiração, edite dados/perfil.json.
 """
 import base64
+import hashlib
 import json
 import math
 import os
@@ -103,6 +104,21 @@ def salva(caminho, svg):
     caminho.write_text(svg + "\n", encoding="utf-8")
 
 
+def salva_versao(pasta, nome, desenho):
+    """Salva com um código do conteúdo no nome e devolve o nome do arquivo.
+
+    Desenho novo ganha nome novo, e o navegador não mostra a imagem antiga.
+    O código vem na frente para o Git comprimir bem as versões do mesmo desenho.
+    """
+    anterior = next(pasta.glob(f"???????-{nome}.svg"), None)
+    if "<!--sem foto-->" in desenho and anterior:
+        return anterior.name  # a foto não baixou agora: mantém o desenho anterior
+    arquivo = f"{hashlib.sha1(desenho.encode()).hexdigest()[:7]}-{nome}.svg"
+    pasta.mkdir(parents=True, exist_ok=True)
+    (pasta / arquivo).write_text(desenho + "\n", encoding="utf-8")
+    return arquivo
+
+
 def svg(x, y, w, h, miolo, rotulo=""):
     nome = f' role="img" aria-label="{escape(rotulo)}"' if rotulo else ""
     return (f'<svg xmlns="http://www.w3.org/2000/svg" width="{w:g}" height="{h:g}" '
@@ -124,10 +140,10 @@ class Quadro:
     def fatia(self, nome, x, y, w, h, link, rotulo, dica=""):
         miolo = "".join(i for x1, y1, x2, y2, i in self.itens
                         if x1 < x + w and x2 > x and y1 < y + h and y2 > y)
-        salva(self.pasta / f"{nome}.svg", svg(x, y, w, h, miolo, rotulo))
-        self.usados.add(f"{nome}.svg")
+        arquivo = salva_versao(self.pasta, nome, svg(x, y, w, h, miolo, rotulo))
+        self.usados.add(arquivo)
         pct = math.floor(w / LARGURA * 1e5) / 1e3
-        origem = f"assets/{self.pasta.name}/{nome}.svg"
+        origem = f"assets/{self.pasta.name}/{arquivo}"
         return (f'<a href="{link}"><img src="{origem}" align="top" width="{pct:g}%" '
                 f'alt="{escape(rotulo)}"' + (f' title="{escape(dica)}"' if dica else "") + "></a>")
 
@@ -334,17 +350,18 @@ def desenha_visitas(nos, idioma):
     alto_no, alto_fileira, tronco = 58, 172, meio + 2
     fileiras = {no: [(v[-maximo:] + [None])[i:i + POR_LINHA] for i in range(0, min(len(v), maximo) + 1, POR_LINHA)]
                 for no, v in nos.items()}
-    q = Quadro("visitas", sum(alto_no + alto_fileira * len(f) for f in fileiras.values()))
 
-    y, html = 0, []
+    usados, html = set(), []
     for c, (no, arvore) in enumerate(fileiras.items()):
+        # Um quadro por árvore: uma visita nova não mexe nos desenhos das outras
+        q = Quadro("visitas", alto_no + alto_fileira * len(arvore))
         cor, nome_no = NOS[no], NOS_EN[no] if en else no
         rotulo = nome_no + (f" · {len(nos[no])}" if len(nos[no]) > maximo else "")
-        larg, base = len(rotulo) * 10.5 + 34, y + alto_no
-        q.poe(meio - larg / 2, y + 17, meio + larg / 2, base,
-              f'<rect x="{meio - larg / 2:g}" y="{y + 17}" width="{larg:g}" height="40" rx="20" fill="#161b22" stroke="{cor}" stroke-width="2.5"/>'
-              + texto(meio, y + 43.5, rotulo, 18.5, peso=600))
-        html.append([(f"no_{c}", 0, y, LARGURA, alto_no, FORMULARIOS[idioma], nome_no)])
+        larg, base = len(rotulo) * 10.5 + 34, alto_no
+        q.poe(meio - larg / 2, 17, meio + larg / 2, base,
+              f'<rect x="{meio - larg / 2:g}" y="17" width="{larg:g}" height="40" rx="20" fill="#161b22" stroke="{cor}" stroke-width="2.5"/>'
+              + texto(meio, 43.5, rotulo, 18.5, peso=600))
+        cortes = [[(f"no_{c}", 0, 0, LARGURA, alto_no, FORMULARIOS[idioma], nome_no)]]
         if len(arvore) > 1:
             fundo = base + alto_fileira * (len(arvore) - 1)
             q.poe(tronco - 2, base, tronco + 2, fundo, f'<path d="M{tronco:g} {base}V{fundo}" stroke="{cor}" stroke-width="3" stroke-opacity=".85"/>')
@@ -364,11 +381,13 @@ def desenha_visitas(nos, idioma):
                 q.poe(x - w / 2 + 1, cy - 45, x + w / 2 - 1, cy + 80, item)
                 fatias.append((login or f"vaga_{c}", x0 + w * k, topo, w, alto_fileira,
                                f"https://github.com/{login}" if login else FORMULARIOS[idioma], f"@{login}" if login else oi))
-            html.append(fatias)
-        y = base + alto_fileira * len(arvore)
-    # As fatias são cortadas só depois de tudo desenhado
-    return q, "\n".join(linha(q.fatia(nome + fim, *resto) for nome, *resto in fatias).replace("<div>", '<div align="center">', 1)
-                        for fatias in html)
+            cortes.append(fatias)
+        # As fatias são cortadas só depois de a árvore estar toda desenhada
+        html += [linha(q.fatia(nome + fim, *resto) for nome, *resto in fatias).replace("<div>", '<div align="center">', 1)
+                 for fatias in cortes]
+        usados |= q.usados
+    q.usados = usados
+    return q, "\n".join(html)
 
 
 def recebe():
