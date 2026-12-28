@@ -1,4 +1,4 @@
-<img src="assets/banner-en.svg" width="100%" alt="Roberta Ferreira, @prfs91: Data Engineering, robotics and social impact. A graph connects math, data, AI, inclusion, sensors and robotics.">
+<img src="assets/topo/banner-en.svg" width="100%" alt="Roberta Ferreira, @prfs91: Data Engineering, robotics and social impact. A graph connects math, data, AI, inclusion, sensors and robotics.">
 
 <p align="center"><a href="README.md"><kbd>🇧🇷 Português</kbd></a> <kbd>🇺🇸 English</kbd></p>
 
@@ -12,7 +12,7 @@
 
 <div align="center">
     <a href="https://github.com/prfs91">
-        <img src="https://raw.githubusercontent.com/prfs91/prfs91/main/programador.png" height="128" width="128" alt="Illustration of a programmer with glasses in front of a computer"><br>
+        <img src="assets/topo/programador.png" height="128" width="128" alt="Illustration of a programmer with glasses in front of a computer"><br>
         <img src="https://readme-typing-svg.demolab.com?color=6495ED&center=true&vCenter=true&width=500&height=45&lines=Hello+Friend!;My+name+is+Roberta.;Data%2C+robotics+and+social+impact;Seeking+a+Data+Engineering+internship" alt="Hello Friend! My name is Roberta. Data, robotics and social impact. Seeking a Data Engineering internship.">
     </a>
 </div>

@@ -1,4 +1,4 @@
-<img src="assets/banner.svg" width="100%" alt="Roberta Ferreira, @prfs91: Engenharia de Dados, robótica e impacto social. Um grafo liga matemática, dados, IA, inclusão, sensores e robótica.">
+<img src="assets/topo/banner.svg" width="100%" alt="Roberta Ferreira, @prfs91: Engenharia de Dados, robótica e impacto social. Um grafo liga matemática, dados, IA, inclusão, sensores e robótica.">
 
 <p align="center"><kbd>🇧🇷 Português</kbd> <a href="README.en.md"><kbd>🇺🇸 English</kbd></a></p>
 
@@ -12,7 +12,7 @@
 
 <div align="center">
     <a href="https://github.com/prfs91">
-        <img src="https://raw.githubusercontent.com/prfs91/prfs91/main/programador.png" height="128" width="128" alt="Ilustração de uma programadora de óculos em frente ao computador"><br>
+        <img src="assets/topo/programador.png" height="128" width="128" alt="Ilustração de uma programadora de óculos em frente ao computador"><br>
         <img src="https://readme-typing-svg.demolab.com?color=6495ED&center=true&vCenter=true&width=500&height=45&lines=Hello+Friend!;My+name+is+Roberta.;Dados%2C+rob%C3%B3tica+e+impacto+social;Busco+est%C3%A1gio+em+Engenharia+de+Dados" alt="Hello Friend! My name is Roberta. Dados, robótica e impacto social. Busco estágio em Engenharia de Dados.">
     </a>
 </div>
