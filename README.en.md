@@ -380,14 +380,14 @@ Pick the node of my mind you connect with, say hi and join the graph.
 <div align="center"><a href="https://github.com/prfs91/prfs91/issues/new?template=guestbook.yml"><img src="assets/visitas/359153a-no_1.en.svg" align="top" width="100%" alt="data"></a></div>
 <div align="center"><a href="https://github.com/prfs91/prfs91/issues/new?template=guestbook.yml"><img src="assets/visitas/4f26d55-vaga_1.en.svg" align="top" width="16.666%" alt="Say hi"></a></div>
 <div align="center"><a href="https://github.com/prfs91/prfs91/issues/new?template=guestbook.yml"><img src="assets/visitas/fdbfe05-no_2.en.svg" align="top" width="100%" alt="AI"></a></div>
-<div align="center"><a href="https://github.com/ciinara"><img src="assets/visitas/6b84019-ciinara.en.svg" align="top" width="16.666%" alt="@ciinara"></a><a href="https://github.com/prfs91/prfs91/issues/new?template=guestbook.yml"><img src="assets/visitas/abacf9a-vaga_2.en.svg" align="top" width="16.666%" alt="Say hi"></a></div>
+<div align="center"><a href="https://github.com/ciinara"><img src="assets/visitas/88f3692-ciinara.en.svg" align="top" width="16.666%" alt="@ciinara"></a><a href="https://github.com/rahoneeeh"><img src="assets/visitas/bfbcf9b-rahoneeeh.en.svg" align="top" width="16.666%" alt="@rahoneeeh"></a><a href="https://github.com/prfs91/prfs91/issues/new?template=guestbook.yml"><img src="assets/visitas/83b7e2a-vaga_2.en.svg" align="top" width="16.666%" alt="Say hi"></a></div>
 <div align="center"><a href="https://github.com/prfs91/prfs91/issues/new?template=guestbook.yml"><img src="assets/visitas/693dd47-no_3.en.svg" align="top" width="100%" alt="inclusion"></a></div>
 <div align="center"><a href="https://github.com/prfs91/prfs91/issues/new?template=guestbook.yml"><img src="assets/visitas/aca2ab7-vaga_3.en.svg" align="top" width="16.666%" alt="Say hi"></a></div>
 <div align="center"><a href="https://github.com/prfs91/prfs91/issues/new?template=guestbook.yml"><img src="assets/visitas/316f938-no_4.en.svg" align="top" width="100%" alt="sensors"></a></div>
 <div align="center"><a href="https://github.com/prfs91/prfs91/issues/new?template=guestbook.yml"><img src="assets/visitas/3135538-vaga_4.en.svg" align="top" width="16.666%" alt="Say hi"></a></div>
 <div align="center"><a href="https://github.com/prfs91/prfs91/issues/new?template=guestbook.yml"><img src="assets/visitas/b6649eb-no_5.en.svg" align="top" width="100%" alt="robotics"></a></div>
 <div align="center"><a href="https://github.com/Ethan-winters25"><img src="assets/visitas/c5f5036-Ethan-winters25.en.svg" align="top" width="16.666%" alt="@Ethan-winters25"></a><a href="https://github.com/prfs91/prfs91/issues/new?template=guestbook.yml"><img src="assets/visitas/ab1bf5b-vaga_5.en.svg" align="top" width="16.666%" alt="Say hi"></a></div>
-<p><sub>How they got here: university or event (1) · LinkedIn (1)</sub></p>
+<p><sub>How they got here: university or event (2) · LinkedIn (1)</sub></p>
 <!--visitas:fim-->
 
 </div>

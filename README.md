@@ -382,14 +382,14 @@ Escolhe em qual nó da minha mente você se conecta, deixa um oi e entra para o 
 <div align="center"><a href="https://github.com/prfs91/prfs91/issues/new?template=livro-de-visitas.yml"><img src="assets/visitas/6df4f52-no_1.svg" align="top" width="100%" alt="dados"></a></div>
 <div align="center"><a href="https://github.com/prfs91/prfs91/issues/new?template=livro-de-visitas.yml"><img src="assets/visitas/4120ccb-vaga_1.svg" align="top" width="16.666%" alt="Deixar um oi"></a></div>
 <div align="center"><a href="https://github.com/prfs91/prfs91/issues/new?template=livro-de-visitas.yml"><img src="assets/visitas/bb948a2-no_2.svg" align="top" width="100%" alt="IA"></a></div>
-<div align="center"><a href="https://github.com/ciinara"><img src="assets/visitas/6b84019-ciinara.svg" align="top" width="16.666%" alt="@ciinara"></a><a href="https://github.com/prfs91/prfs91/issues/new?template=livro-de-visitas.yml"><img src="assets/visitas/0b918e4-vaga_2.svg" align="top" width="16.666%" alt="Deixar um oi"></a></div>
+<div align="center"><a href="https://github.com/ciinara"><img src="assets/visitas/88f3692-ciinara.svg" align="top" width="16.666%" alt="@ciinara"></a><a href="https://github.com/rahoneeeh"><img src="assets/visitas/bfbcf9b-rahoneeeh.svg" align="top" width="16.666%" alt="@rahoneeeh"></a><a href="https://github.com/prfs91/prfs91/issues/new?template=livro-de-visitas.yml"><img src="assets/visitas/e1363a6-vaga_2.svg" align="top" width="16.666%" alt="Deixar um oi"></a></div>
 <div align="center"><a href="https://github.com/prfs91/prfs91/issues/new?template=livro-de-visitas.yml"><img src="assets/visitas/4e48650-no_3.svg" align="top" width="100%" alt="inclusão"></a></div>
 <div align="center"><a href="https://github.com/prfs91/prfs91/issues/new?template=livro-de-visitas.yml"><img src="assets/visitas/c7e6240-vaga_3.svg" align="top" width="16.666%" alt="Deixar um oi"></a></div>
 <div align="center"><a href="https://github.com/prfs91/prfs91/issues/new?template=livro-de-visitas.yml"><img src="assets/visitas/440bb16-no_4.svg" align="top" width="100%" alt="sensores"></a></div>
 <div align="center"><a href="https://github.com/prfs91/prfs91/issues/new?template=livro-de-visitas.yml"><img src="assets/visitas/ebf8bcc-vaga_4.svg" align="top" width="16.666%" alt="Deixar um oi"></a></div>
 <div align="center"><a href="https://github.com/prfs91/prfs91/issues/new?template=livro-de-visitas.yml"><img src="assets/visitas/62b0cc0-no_5.svg" align="top" width="100%" alt="robótica"></a></div>
 <div align="center"><a href="https://github.com/Ethan-winters25"><img src="assets/visitas/c5f5036-Ethan-winters25.svg" align="top" width="16.666%" alt="@Ethan-winters25"></a><a href="https://github.com/prfs91/prfs91/issues/new?template=livro-de-visitas.yml"><img src="assets/visitas/f1ee2ca-vaga_5.svg" align="top" width="16.666%" alt="Deixar um oi"></a></div>
-<p><sub>Como chegaram até aqui: UFPA ou evento (1) · LinkedIn (1)</sub></p>
+<p><sub>Como chegaram até aqui: UFPA ou evento (2) · LinkedIn (1)</sub></p>
 <!--visitas:fim-->
 
 </div>
