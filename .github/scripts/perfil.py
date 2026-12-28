@@ -267,7 +267,7 @@ PERGUNTAS = {
     "Em qual nó da minha mente você se conecta?": "tema", "Which node of my mind do you connect with?": "tema",
     "Posso te mostrar no grafo?": "mostrar", "May I show you in the graph?": "mostrar",
 }
-VAGAS_POR_LINHA, MAXIMO = 6, 12
+POR_LINHA, LINHAS_POR_NO = 6, 3  # tamanho de cada árvore: 17 pessoas e o convite
 
 
 def respostas(corpo):
@@ -303,10 +303,8 @@ def visitas():
             no = r.get("tema", "").split(" / ")[0]
             no = NOS_PT.get(no, no)
             lista[i["user"]["login"]] = no if no in NOS else "dados"
-    nos = list(lista.items())[:MAXIMO]
-    vazios = -len(nos) % VAGAS_POR_LINHA or (0 if nos else VAGAS_POR_LINHA)
-    temas = list(NOS)
-    nos += [(None, temas[(len(nos) + k) % len(temas)]) for k in range(vazios)]
+    # Cada nó é uma árvore, com quem o escolheu embaixo, por ordem de chegada
+    nos = {no: [l for l, escolhido in reversed(lista.items()) if escolhido == no] for no in NOS}
 
     usados, desenhos = set(), {i: desenha_visitas(nos, i) for i in READMES}
     for q, _ in desenhos.values():
@@ -325,34 +323,52 @@ def visitas():
 
 
 def desenha_visitas(nos, idioma):
-    """Desenha os nós no idioma do README e devolve (quadro, HTML)."""
+    """Desenha uma árvore por nó, uma embaixo da outra, e devolve (quadro, HTML).
+
+    O nó fica no meio e as pessoas, embaixo dele. Quando a fileira enche, a
+    árvore ganha outra: o tronco desce pelo vão entre a terceira e a quarta foto.
+    """
     en = idioma == "en"
     fim, convite, oi = (".en", "you?", "Say hi") if en else ("", "você?", "Deixar um oi")
-    w, h, fileiras = LARGURA / VAGAS_POR_LINHA, 236, len(nos) // VAGAS_POR_LINHA
-    q = Quadro("visitas", h * fileiras)
-    for n in range(fileiras):
-        y = n * h + 44
-        q.poe(w / 2, y - 1, LARGURA - w / 2, y + 1,
-              f'<path d="M{w / 2} {y}H{LARGURA - w / 2}" stroke="{BORDA}" stroke-width="3" stroke-dasharray="2 9" stroke-linecap="round"/>')
-    for k, (login, tema) in enumerate(nos):
-        x, y0, cor = w * (k % VAGAS_POR_LINHA + .5), h * (k // VAGAS_POR_LINHA), NOS[tema]
-        nome_no = NOS_EN[tema] if en else tema
-        larg = len(nome_no) * 10.5 + 34
-        item = (f'<path d="M{x} {y0 + 62}V{y0 + 90}" stroke="{cor}" stroke-width="3"/>'
-                f'<rect x="{x - larg / 2:g}" y="{y0 + 24}" width="{larg:g}" height="40" rx="20" fill="#161b22" stroke="{cor}" stroke-width="2.5"/>'
-                + texto(x, y0 + 50.5, nome_no, 18.5, peso=600))
-        if login:
-            nome = login if len(login) <= 17 else login[:16] + "…"
-            item += bolinha(login, x, y0 + 137, 41, cor) + etiqueta(x, y0 + 198, "@" + nome, 16.5, cor)
-        else:
-            item += (f'<circle cx="{x}" cy="{y0 + 137}" r="43" fill="none" stroke="{cor}" stroke-width="3" stroke-dasharray="7 8" stroke-opacity=".75"/>'
-                     f'<path d="M{x - 13} {y0 + 137}h26M{x} {y0 + 124}v26" stroke="{cor}" stroke-width="4" stroke-linecap="round"/>'
-                     + texto(x, y0 + 211, convite, 18.5, "#848d97"))
-        q.poe(x - w / 2 + 1, y0, x + w / 2 - 1, y0 + h, item)
-    return q, "\n".join(linha(
-        q.fatia((login or f"vaga-{n}-{k}") + fim, w * k, h * n, w, h,
-                f"https://github.com/{login}" if login else FORMULARIOS[idioma], f"@{login}" if login else oi)
-        for k, (login, _) in enumerate(nos[n * VAGAS_POR_LINHA:(n + 1) * VAGAS_POR_LINHA])) for n in range(fileiras))
+    w, meio, maximo = LARGURA / POR_LINHA, LARGURA / 2, POR_LINHA * LINHAS_POR_NO - 1
+    alto_no, alto_fileira, tronco = 58, 172, meio + 2
+    fileiras = {no: [(v[-maximo:] + [None])[i:i + POR_LINHA] for i in range(0, min(len(v), maximo) + 1, POR_LINHA)]
+                for no, v in nos.items()}
+    q = Quadro("visitas", sum(alto_no + alto_fileira * len(f) for f in fileiras.values()))
+
+    y, html = 0, []
+    for c, (no, arvore) in enumerate(fileiras.items()):
+        cor, nome_no = NOS[no], NOS_EN[no] if en else no
+        rotulo = nome_no + (f" · {len(nos[no])}" if len(nos[no]) > maximo else "")
+        larg, base = len(rotulo) * 10.5 + 34, y + alto_no
+        q.poe(meio - larg / 2, y + 17, meio + larg / 2, base,
+              f'<rect x="{meio - larg / 2:g}" y="{y + 17}" width="{larg:g}" height="40" rx="20" fill="#161b22" stroke="{cor}" stroke-width="2.5"/>'
+              + texto(meio, y + 43.5, rotulo, 18.5, peso=600))
+        html.append([(f"no_{c}", 0, y, LARGURA, alto_no, FORMULARIOS[idioma], nome_no)])
+        if len(arvore) > 1:
+            fundo = base + alto_fileira * (len(arvore) - 1)
+            q.poe(tronco - 2, base, tronco + 2, fundo, f'<path d="M{tronco:g} {base}V{fundo}" stroke="{cor}" stroke-width="3" stroke-opacity=".85"/>')
+        for n, fileira in enumerate(arvore):
+            topo, x0, fatias = base + alto_fileira * n, meio - w * len(fileira) / 2, []
+            cy, origem_x = topo + 82, tronco if n else meio
+            for k, login in enumerate(fileira):
+                x = x0 + w * (k + .5)
+                q.poe(origem_x, topo, x, cy - 45, curva(origem_x, topo, x, cy - 45, cor))
+                if login:
+                    nome = login if len(login) <= 17 else login[:16] + "…"
+                    item = bolinha(login, x, cy, 41, cor) + etiqueta(x, cy + 61, "@" + nome, 16.5, cor)
+                else:
+                    item = (f'<circle cx="{x:g}" cy="{cy}" r="43" fill="none" stroke="{cor}" stroke-width="3" stroke-dasharray="7 8" stroke-opacity=".75"/>'
+                            f'<path d="M{x - 13:g} {cy}h26M{x:g} {cy - 13}v26" stroke="{cor}" stroke-width="4" stroke-linecap="round"/>'
+                            + texto(x, cy + 74, convite, 18.5, "#848d97"))
+                q.poe(x - w / 2 + 1, cy - 45, x + w / 2 - 1, cy + 80, item)
+                fatias.append((login or f"vaga_{c}", x0 + w * k, topo, w, alto_fileira,
+                               f"https://github.com/{login}" if login else FORMULARIOS[idioma], f"@{login}" if login else oi))
+            html.append(fatias)
+        y = base + alto_fileira * len(arvore)
+    # As fatias são cortadas só depois de tudo desenhado
+    return q, "\n".join(linha(q.fatia(nome + fim, *resto) for nome, *resto in fatias).replace("<div>", '<div align="center">', 1)
+                        for fatias in html)
 
 
 def recebe():
