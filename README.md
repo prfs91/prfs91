@@ -373,7 +373,18 @@ Eu gosto de saber quem passa por aqui e o que trouxe cada pessoa: um post, um co
 Escolhe em qual nó da minha mente você se conecta, deixa um oi e entra para o grafo.
 
 <!--visitas:inicio-->
-<div><a href="https://github.com/ciinara"><img src="assets/visitas/ciinara.svg" align="top" width="16.666%" alt="@ciinara"></a><a href="https://github.com/Ethan-winters25"><img src="assets/visitas/Ethan-winters25.svg" align="top" width="16.666%" alt="@Ethan-winters25"></a><a href="https://github.com/prfs91/prfs91/issues/new?template=livro-de-visitas.yml"><img src="assets/visitas/vaga-0-2.svg" align="top" width="16.666%" alt="Deixar um oi"></a><a href="https://github.com/prfs91/prfs91/issues/new?template=livro-de-visitas.yml"><img src="assets/visitas/vaga-0-3.svg" align="top" width="16.666%" alt="Deixar um oi"></a><a href="https://github.com/prfs91/prfs91/issues/new?template=livro-de-visitas.yml"><img src="assets/visitas/vaga-0-4.svg" align="top" width="16.666%" alt="Deixar um oi"></a><a href="https://github.com/prfs91/prfs91/issues/new?template=livro-de-visitas.yml"><img src="assets/visitas/vaga-0-5.svg" align="top" width="16.666%" alt="Deixar um oi"></a></div>
+<div align="center"><a href="https://github.com/prfs91/prfs91/issues/new?template=livro-de-visitas.yml"><img src="assets/visitas/no_0.svg" align="top" width="100%" alt="matemática"></a></div>
+<div align="center"><a href="https://github.com/prfs91/prfs91/issues/new?template=livro-de-visitas.yml"><img src="assets/visitas/vaga_0.svg" align="top" width="16.666%" alt="Deixar um oi"></a></div>
+<div align="center"><a href="https://github.com/prfs91/prfs91/issues/new?template=livro-de-visitas.yml"><img src="assets/visitas/no_1.svg" align="top" width="100%" alt="dados"></a></div>
+<div align="center"><a href="https://github.com/prfs91/prfs91/issues/new?template=livro-de-visitas.yml"><img src="assets/visitas/vaga_1.svg" align="top" width="16.666%" alt="Deixar um oi"></a></div>
+<div align="center"><a href="https://github.com/prfs91/prfs91/issues/new?template=livro-de-visitas.yml"><img src="assets/visitas/no_2.svg" align="top" width="100%" alt="IA"></a></div>
+<div align="center"><a href="https://github.com/ciinara"><img src="assets/visitas/ciinara.svg" align="top" width="16.666%" alt="@ciinara"></a><a href="https://github.com/prfs91/prfs91/issues/new?template=livro-de-visitas.yml"><img src="assets/visitas/vaga_2.svg" align="top" width="16.666%" alt="Deixar um oi"></a></div>
+<div align="center"><a href="https://github.com/prfs91/prfs91/issues/new?template=livro-de-visitas.yml"><img src="assets/visitas/no_3.svg" align="top" width="100%" alt="inclusão"></a></div>
+<div align="center"><a href="https://github.com/prfs91/prfs91/issues/new?template=livro-de-visitas.yml"><img src="assets/visitas/vaga_3.svg" align="top" width="16.666%" alt="Deixar um oi"></a></div>
+<div align="center"><a href="https://github.com/prfs91/prfs91/issues/new?template=livro-de-visitas.yml"><img src="assets/visitas/no_4.svg" align="top" width="100%" alt="sensores"></a></div>
+<div align="center"><a href="https://github.com/prfs91/prfs91/issues/new?template=livro-de-visitas.yml"><img src="assets/visitas/vaga_4.svg" align="top" width="16.666%" alt="Deixar um oi"></a></div>
+<div align="center"><a href="https://github.com/prfs91/prfs91/issues/new?template=livro-de-visitas.yml"><img src="assets/visitas/no_5.svg" align="top" width="100%" alt="robótica"></a></div>
+<div align="center"><a href="https://github.com/Ethan-winters25"><img src="assets/visitas/Ethan-winters25.svg" align="top" width="16.666%" alt="@Ethan-winters25"></a><a href="https://github.com/prfs91/prfs91/issues/new?template=livro-de-visitas.yml"><img src="assets/visitas/vaga_5.svg" align="top" width="16.666%" alt="Deixar um oi"></a></div>
 <p><sub>Como chegaram até aqui: UFPA ou evento (1) · LinkedIn (1)</sub></p>
 <!--visitas:fim-->
 
@@ -446,6 +457,6 @@ Estes perfis me inspiraram na criação deste README. Obrigada! 💜
 
 ---
 
-**Última modificação em:** 27/12/2026 às 18:24 (Belém, UTC-3)
+**Última modificação em:** 28/12/2026 às 14:42 (Belém, UTC-3)
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:6495ED,50:8A2BE2,100:009688&height=90&section=footer" width="100%" alt="" />

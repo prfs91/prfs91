@@ -371,7 +371,18 @@ I like knowing who stops by and what brought each person here: a post, a commit,
 Pick the node of my mind you connect with, say hi and join the graph.
 
 <!--visitas:inicio-->
-<div><a href="https://github.com/ciinara"><img src="assets/visitas/ciinara.en.svg" align="top" width="16.666%" alt="@ciinara"></a><a href="https://github.com/Ethan-winters25"><img src="assets/visitas/Ethan-winters25.en.svg" align="top" width="16.666%" alt="@Ethan-winters25"></a><a href="https://github.com/prfs91/prfs91/issues/new?template=guestbook.yml"><img src="assets/visitas/vaga-0-2.en.svg" align="top" width="16.666%" alt="Say hi"></a><a href="https://github.com/prfs91/prfs91/issues/new?template=guestbook.yml"><img src="assets/visitas/vaga-0-3.en.svg" align="top" width="16.666%" alt="Say hi"></a><a href="https://github.com/prfs91/prfs91/issues/new?template=guestbook.yml"><img src="assets/visitas/vaga-0-4.en.svg" align="top" width="16.666%" alt="Say hi"></a><a href="https://github.com/prfs91/prfs91/issues/new?template=guestbook.yml"><img src="assets/visitas/vaga-0-5.en.svg" align="top" width="16.666%" alt="Say hi"></a></div>
+<div align="center"><a href="https://github.com/prfs91/prfs91/issues/new?template=guestbook.yml"><img src="assets/visitas/no_0.en.svg" align="top" width="100%" alt="math"></a></div>
+<div align="center"><a href="https://github.com/prfs91/prfs91/issues/new?template=guestbook.yml"><img src="assets/visitas/vaga_0.en.svg" align="top" width="16.666%" alt="Say hi"></a></div>
+<div align="center"><a href="https://github.com/prfs91/prfs91/issues/new?template=guestbook.yml"><img src="assets/visitas/no_1.en.svg" align="top" width="100%" alt="data"></a></div>
+<div align="center"><a href="https://github.com/prfs91/prfs91/issues/new?template=guestbook.yml"><img src="assets/visitas/vaga_1.en.svg" align="top" width="16.666%" alt="Say hi"></a></div>
+<div align="center"><a href="https://github.com/prfs91/prfs91/issues/new?template=guestbook.yml"><img src="assets/visitas/no_2.en.svg" align="top" width="100%" alt="AI"></a></div>
+<div align="center"><a href="https://github.com/ciinara"><img src="assets/visitas/ciinara.en.svg" align="top" width="16.666%" alt="@ciinara"></a><a href="https://github.com/prfs91/prfs91/issues/new?template=guestbook.yml"><img src="assets/visitas/vaga_2.en.svg" align="top" width="16.666%" alt="Say hi"></a></div>
+<div align="center"><a href="https://github.com/prfs91/prfs91/issues/new?template=guestbook.yml"><img src="assets/visitas/no_3.en.svg" align="top" width="100%" alt="inclusion"></a></div>
+<div align="center"><a href="https://github.com/prfs91/prfs91/issues/new?template=guestbook.yml"><img src="assets/visitas/vaga_3.en.svg" align="top" width="16.666%" alt="Say hi"></a></div>
+<div align="center"><a href="https://github.com/prfs91/prfs91/issues/new?template=guestbook.yml"><img src="assets/visitas/no_4.en.svg" align="top" width="100%" alt="sensors"></a></div>
+<div align="center"><a href="https://github.com/prfs91/prfs91/issues/new?template=guestbook.yml"><img src="assets/visitas/vaga_4.en.svg" align="top" width="16.666%" alt="Say hi"></a></div>
+<div align="center"><a href="https://github.com/prfs91/prfs91/issues/new?template=guestbook.yml"><img src="assets/visitas/no_5.en.svg" align="top" width="100%" alt="robotics"></a></div>
+<div align="center"><a href="https://github.com/Ethan-winters25"><img src="assets/visitas/Ethan-winters25.en.svg" align="top" width="16.666%" alt="@Ethan-winters25"></a><a href="https://github.com/prfs91/prfs91/issues/new?template=guestbook.yml"><img src="assets/visitas/vaga_5.en.svg" align="top" width="16.666%" alt="Say hi"></a></div>
 <p><sub>How they got here: university or event (1) · LinkedIn (1)</sub></p>
 <!--visitas:fim-->
 
@@ -444,6 +455,6 @@ These profiles inspired me as I created this README. Thank you! 💜
 
 ---
 
-**Last updated:** 2026-12-27 at 18:24 (Belém, UTC-3)
+**Last updated:** 2026-12-28 at 14:42 (Belém, UTC-3)
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:6495ED,50:8A2BE2,100:009688&height=90&section=footer" width="100%" alt="" />
