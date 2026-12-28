@@ -370,6 +370,10 @@ If my mind is a graph, these are the people who became connections. Click a phot
 I like knowing who stops by and what brought each person here: a post, a commit, a recommendation or pure curiosity.<br>
 Pick the node of my mind you connect with, say hi and join the graph.
 
+<a href="https://github.com/prfs91/prfs91/issues/new?template=guestbook.yml"><img src="assets/botoes/oi-en.svg" height="38" alt="Say hi"></a>
+
+<sub>Your message will be public on GitHub. If it is about a job, please <a href="mailto:robertaferreira.ec@gmail.com">email me</a>.</sub>
+
 <!--visitas:inicio-->
 <div align="center"><a href="https://github.com/prfs91/prfs91/issues/new?template=guestbook.yml"><img src="assets/visitas/05b1123-no_0.en.svg" align="top" width="100%" alt="math"></a></div>
 <div align="center"><a href="https://github.com/prfs91/prfs91/issues/new?template=guestbook.yml"><img src="assets/visitas/4f2afc9-vaga_0.en.svg" align="top" width="16.666%" alt="Say hi"></a></div>
@@ -385,12 +389,6 @@ Pick the node of my mind you connect with, say hi and join the graph.
 <div align="center"><a href="https://github.com/Ethan-winters25"><img src="assets/visitas/c5f5036-Ethan-winters25.en.svg" align="top" width="16.666%" alt="@Ethan-winters25"></a><a href="https://github.com/prfs91/prfs91/issues/new?template=guestbook.yml"><img src="assets/visitas/ab1bf5b-vaga_5.en.svg" align="top" width="16.666%" alt="Say hi"></a></div>
 <p><sub>How they got here: university or event (1) · LinkedIn (1)</sub></p>
 <!--visitas:fim-->
-
-<br>
-
-<a href="https://github.com/prfs91/prfs91/issues/new?template=guestbook.yml"><img src="assets/botoes/oi-en.svg" height="38" alt="Say hi"></a>
-
-<sub>Your message will be public on GitHub. If it is about a job, please <a href="mailto:robertaferreira.ec@gmail.com">email me</a>.</sub>
 
 </div>
 

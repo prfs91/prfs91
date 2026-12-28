@@ -372,6 +372,10 @@ Se minha mente é um grafo, estas são as pessoas que viraram conexão. Clica na
 Eu gosto de saber quem passa por aqui e o que trouxe cada pessoa: um post, um commit, uma indicação ou pura curiosidade.<br>
 Escolhe em qual nó da minha mente você se conecta, deixa um oi e entra para o grafo.
 
+<a href="https://github.com/prfs91/prfs91/issues/new?template=livro-de-visitas.yml"><img src="assets/botoes/oi.svg" height="38" alt="Deixar um oi"></a>
+
+<sub>O recado fica público no GitHub. Se for sobre vaga, me chama por <a href="mailto:robertaferreira.ec@gmail.com">e-mail</a>.</sub>
+
 <!--visitas:inicio-->
 <div align="center"><a href="https://github.com/prfs91/prfs91/issues/new?template=livro-de-visitas.yml"><img src="assets/visitas/e7b8772-no_0.svg" align="top" width="100%" alt="matemática"></a></div>
 <div align="center"><a href="https://github.com/prfs91/prfs91/issues/new?template=livro-de-visitas.yml"><img src="assets/visitas/63c157d-vaga_0.svg" align="top" width="16.666%" alt="Deixar um oi"></a></div>
@@ -387,12 +391,6 @@ Escolhe em qual nó da minha mente você se conecta, deixa um oi e entra para o 
 <div align="center"><a href="https://github.com/Ethan-winters25"><img src="assets/visitas/c5f5036-Ethan-winters25.svg" align="top" width="16.666%" alt="@Ethan-winters25"></a><a href="https://github.com/prfs91/prfs91/issues/new?template=livro-de-visitas.yml"><img src="assets/visitas/f1ee2ca-vaga_5.svg" align="top" width="16.666%" alt="Deixar um oi"></a></div>
 <p><sub>Como chegaram até aqui: UFPA ou evento (1) · LinkedIn (1)</sub></p>
 <!--visitas:fim-->
-
-<br>
-
-<a href="https://github.com/prfs91/prfs91/issues/new?template=livro-de-visitas.yml"><img src="assets/botoes/oi.svg" height="38" alt="Deixar um oi"></a>
-
-<sub>O recado fica público no GitHub. Se for sobre vaga, me chama por <a href="mailto:robertaferreira.ec@gmail.com">e-mail</a>.</sub>
 
 </div>
 
